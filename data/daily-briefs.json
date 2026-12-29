@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T02:24:21.083Z",
+  "generatedAt": "2026-12-29T09:44:31.064Z",
   "range": {
     "start": "2026-01-01",
     "end": "2026-12-29"
   },
   "totals": {
-    "news": 1233,
-    "research": 306,
-    "policy": 564,
+    "news": 1234,
+    "research": 307,
+    "policy": 568,
     "days": 317
   },
   "briefs": [
@@ -73,13 +73,13 @@
       "news": [
         {
           "category": "policy",
-          "categoryReason": "核心事件为荷兰法院对Meta的临时禁令及多国AI相关执法与司法裁定，以规则和案件为核心。",
+          "categoryReason": "核心事件为荷兰法院对Meta的临时禁令及多国AI相关执法、司法裁定，主旨是规则与案件进展。",
           "date": "2026-12-28",
           "platform": "LegalTech Daily",
           "titleEn": "ComplexDiscovery Daily Signal (Beta), Dec. 28, 2026 | Pulled offline, held to account: an interim Dutch ban on Meta glasses and a holiday of shutdowns",
-          "titleZh": "阿姆斯特丹法院临时禁止Meta在荷兰提供智能眼镜并禁止用录音训练AI",
+          "titleZh": "ComplexDiscovery每日信号（测试版），2026年12月28日 | 被强制下线、被追究责任：荷兰对Meta眼镜的临时禁令与停摆假期",
           "url": "https://www.legaltechdaily.com/2026/12/complexdiscovery-daily-signal-beta-dec-28-2026-pulled-offline-held-to-account-an-interim-dutch-ban-on-meta-glasses-and-a-holiday-of-shutdowns",
-          "summaryZh": "2026年12月24日，阿姆斯特丹一家临时救济法院裁定，禁止Meta在荷兰提供其摄像智能眼镜，并禁止其使用荷兰居民的录音训练AI模型。若Meta不遵守该裁决，自2027年1月18日起每日罚款10万欧元。Meta表示将提起上诉。此外，HaloPSA平台因公开的无登录漏洞利用事件，被Halo下线约八小时后恢复修补后的实例。特拉华州泄露数据库显示Vagaro泄露事件影响16,880,667人，其通知称攻击者使用了AI工具。谷歌披露Debian的anacron包中存在后门；白宫发布AI工作组备忘录，指示各机构利用现行法律打击与AI相关的违法行为；FinCEN敲定针对《银行保密法》和制裁线索的举报人奖励规则；英国上诉法庭裁定亲自诉讼的当事人不能将上诉外包给AI。芬兰调查人员正在检验可能从被击落的Kh-101导弹中回收的电子设备。该简报基于截至2026年12月28日12:30 UTC审阅的公开来源，每项进展均标注状态、意义与来源，并说明局限。",
+          "summaryZh": "阿姆斯特丹临时救济法官12月24日裁定，禁止Meta在荷兰提供其摄像眼镜，并禁止其使用荷兰居民录音训练AI模型；若Meta不遵守，将从1月18日起每日罚款10万欧元。Meta表示将提起上诉。HaloPSA出现无需登录的公开漏洞利用后，Halo将托管平台下线约八小时，随后恢复已修补实例。特拉华州违规数据库列出Vagaro泄露事件受影响人数为16,880,667人，其通知称攻击者使用了AI工具。谷歌披露Debian的anacron软件包存在后门；白宫发布AI工作组备忘录，指示各机构利用现行法律打击与AI相关的违法行为；FinCEN敲定针对《银行保密法》和制裁线索举报人的奖励规则；英国上诉法庭裁定，无律师代理的当事人不能将上诉工作外包给AI。芬兰调查人员正在检查可能从被击落的Kh-101导弹中回收的电子设备。完整版提供每项进展的状态、重要性、来源及当日事件之间的关联。",
           "bodyHtml": "<div class=\"cd-daily-signal\">\n<h3>DAILY SIGNAL &middot; MONDAY, DEC. 28, 2026</h3>\n<p>An Amsterdam interim relief judge barred Meta from offering its camera glasses in the Netherlands and from training AI on recordings of Dutch residents, a ruling Meta says it will appeal; Halo took its hosted HaloPSA platform offline after a public exploit, and Delaware&rsquo;s breach database listed 16,880,667 affected in the Vagaro breach.</p>\n<p>Reflects public sources reviewed through 12:30 UTC, 28 Dec 2026.</p>\n<h3>Today in brief</h3>\n<p>Among developments selected since the Friday edition, an Amsterdam interim relief judge on Dec. 24 barred Meta from offering its camera glasses in the Netherlands and from using recordings of Dutch residents to train AI models, with penalties of EUR 100,000 a day from Jan. 18 if Meta does not comply; Meta says it will appeal. A public no-login exploit for HaloPSA led Halo to take its hosted platform offline for about eight hours before restoring patched instances, and Delaware&rsquo;s breach database listed 16,880,667 affected in the Vagaro breach, whose notice says the attacker was using AI tools.</p>\n<p>Google disclosed a backdoor in Debian&rsquo;s anacron package, the White House posted an AI task force memo telling agencies to use existing law against AI-related misconduct, FinCEN finalized a whistleblower award rule for Bank Secrecy Act and sanctions tips, and a UK appeal tribunal said litigants in person cannot outsource their appeals to AI. In Finland, investigators are examining electronics probably recovered from the downed Kh-101 missile.</p>\n<h3>Today&rsquo;s priorities</h3>\n<div>\n<table>\n<thead>\n<tr>\n<th>Development</th>\n<th>What to consider</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><b>Self-hosted HaloPSA</b></td>\n<td>Consider confirming with any managed provider running self-hosted HaloPSA that it has patched (Halo&rsquo;s WAF rules are a stopgap until then), and that IIS logs were copied before changes.</td>\n</tr>\n<tr>\n<td><b>anacron backdoor</b></td>\n<td>Consider preserving logs and file-system artifacts on affected Linux builds before cleanup if compromise is suspected.</td>\n</tr>\n<tr>\n<td><b>Recordings for AI training</b></td>\n<td>Consider whether recordings of Dutch residents held for AI training can be identified and set apart.</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>At a glance</h3>\n<div>\n<table>\n<thead>\n<tr>\n<th>Development</th>\n<th>Where</th>\n<th>Status</th>\n<th>Next date</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><b>Halo takes hosted HaloPSA offline after public no-login exploit, restores patched instances</b></td>\n<td>Global</td>\n<td>Hosted instances restored Dec. 28</td>\n<td>No date set</td>\n</tr>\n<tr>\n<td><b>Google finds backdoor hidden for a year in Debian&rsquo;s anacron package</b></td>\n<td>Global</td>\n<td>Disclosed Dec. 23</td>\n<td>No timeline set</td>\n</tr>\n<tr>\n<td><b>Orlando Health names AI-enabled ARTEX tool in hospital outage, BleepingComputer reports</b></td>\n<td>Florida</td>\n<td>Reported Dec. 26</td>\n<td>No fixed date</td>\n</tr>\n<tr>\n<td><b>Singapore raises its cyber threat alert level as Australian agencies suspend selected online services</b></td>\n<td>Singapore and Australia</td>\n<td>Heightened alert announced Dec. 23</td>\n<td>Jan. 4, 2027</td>\n</tr>\n<tr>\n<td><b>Amsterdam interim judge bars Meta glasses sales and AI training on recordings of Dutch residents</b></td>\n<td>Netherlands</td>\n<td>Interim relief Dec. 24</td>\n<td>Jan. 18, 2027</td>\n</tr>\n<tr>\n<td><b>Delaware lists 16.88 million affected in Vagaro breach; Vagaro says attacker used AI tools</b></td>\n<td>United States (Delaware, Washington)</td>\n<td>State filings Dec. 21-22</td>\n<td>Dec. 30, 2026</td>\n</tr>\n<tr>\n<td><b>White House AI task force tells agencies to police AI risks under existing law</b></td>\n<td>United States (federal)</td>\n<td>Memo posted Dec. 22</td>\n<td>No deadline set</td>\n</tr>\n<tr>\n<td><b>UK appeal tribunal warns litigants in person cannot outsource appeals to AI</b></td>\n<td>England and Wales</td>\n<td>Judgment Dec. 21</td>\n<td>None scheduled</td>\n</tr>\n<tr>\n<td><b>FinCEN finalizes whistleblower award rule: 10 to 30 percent for AML and sanctions tips</b></td>\n<td>United States (federal)</td>\n<td>Final rule published Dec. 23</td>\n<td>Jan. 22, 2027</td>\n</tr>\n<tr>\n<td><b>Finnish investigators examine electronics probably from missile wreck; NATO official describes AWACS plan</b></td>\n<td>Finland</td>\n<td>Reported Dec. 27-28</td>\n<td>No date set</td>\n</tr>\n<tr>\n<td><b>Finland investigates suspected Russian military aircraft violation off Porvoo after missile shootdown</b></td>\n<td>Finland</td>\n<td>Suspected violation Dec. 25</td>\n<td>No timeline set</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3>Read the full edition</h3>\n<p>The full edition gives each development&rsquo;s status, why it matters and its sources, and how today&rsquo;s stories connect. Scroll within the viewer to page through it, or use the download link to open the PDF on its own.</p>\n<p><a class=\"pdfemb-viewer\" data-download=\"on\" data-height=\"max\" data-mobile-width=\"0\" data-newwindow=\"on\" data-pagetextbox=\"off\" data-scrollbar=\"none\" data-scrolltotop=\"off\" data-startfpzoom=\"100\" data-startzoom=\"100\" data-toolbar-fixed=\"off\" data-toolbar=\"bottom\" data-tracking=\"on\" data-width=\"max\" href=\"https://complexdiscovery.com/wp-content/uploads/2026/12/ComplexDiscovery-Daily-Signal-28-Dec-2026-revised-3.pdf\">ComplexDiscovery Daily Signal &#8211; 28 Dec 2026 &#8211; revised 3<br /></a></p>\n<p>If the edition does not display on your device, <a href=\"https://complexdiscovery.com/wp-content/uploads/2026/12/ComplexDiscovery-Daily-Signal-28-Dec-2026-revised-3.pdf\">use the download link</a>.</p>\n<div>\n<h3>About the Daily Signal</h3>\n<p>The ComplexDiscovery Daily Signal is a ComplexDiscovery O&Uuml; summary of selected public developments in its areas of interest: cybersecurity, information governance and eDiscovery. It is representative of ComplexDiscovery&rsquo;s daily tracking and is not all-inclusive.</p>\n<p>Each edition opens with Today in brief, Today&rsquo;s priorities and At a glance, followed by a full edition that explains what changed, why it matters, the status of each item and the dates to watch next.</p>\n<p>Each daily review checks about 200 public sources, including regulators, courts, government agencies, threat researchers, trade publications and Estonian and Finnish outlets. A development is included when its primary document, such as the ruling, filing or official notice, has been read in full, or when reports on it from at least two named news outlets have been read. An item that relies on a single outlet, or on a document read only in part, says so. Publication dates and key facts are checked against the cited sources before publication, and each item names its sources and notes any limits.</p>\n<p>This update is news analysis, not legal, security or investment advice, and it endorses no provider. Errors found after distribution are corrected with a dated note.</p>\n<p>This update was researched and drafted with the assistance of generative AI and large language model technologies. It was published after human editing and human-in-the-loop editorial review.</p>\n<p>Event listing: <a href=\"https://complexdiscovery.com/the-2027-event-horizon-europes-smaller-rooms-and-the-transatlantic-legal-tech-calendar/\">the ComplexDiscovery event horizon</a>. All editions: <a href=\"https://complexdiscovery.com/category/signal/\">the Daily Signal archive</a>. More news analysis: <a href=\"https://complexdiscovery.com\">complexdiscovery.com</a>.</p>\n</div>\n</div>\n<p>The post <a href=\"https://complexdiscovery.com/complexdiscovery-daily-signal-2026-12-28/\">ComplexDiscovery Daily Signal (Beta), Dec. 28, 2026 | Pulled offline, held to account: an interim Dutch ban on Meta glasses and a holiday of shutdowns</a> appeared first on <a href=\"https://complexdiscovery.com\">ComplexDiscovery</a>.</p>",
           "bodyText": "An Amsterdam interim relief judge barred Meta from offering its camera glasses in the Netherlands and from training AI on recordings of Dutch residents, a ruling Meta says it will appeal; Halo took its hosted HaloPSA platform offline after a public exploit, and Delaware’s breach database listed 16,880,667 affected in the Vagaro breach. Reflects public sources reviewed through 12:30 UTC, 28 Dec 2026. Among developments selected since the Friday edition, an Amsterdam interim relief judge on Dec. 24 barred Meta from offering its camera glasses in the Netherlands and from using recordings of Dutch residents to train AI models, with penalties of EUR 100,000 a day from Jan. 18 if Meta does not comply; Meta says it will appeal. A public no-login exploit for HaloPSA led Halo to take its hosted platform offline for about eight hours before restoring patched instances, and Delaware’s breach database listed 16,880,667 affected in the Vagaro breach, whose notice says the attacker was using AI tools. Google disclosed a backdoor in Debian’s anacron package, the White House posted an AI task force memo telling agencies to use existing law against AI-related misconduct, FinCEN finalized a whistleblower award rule for Bank Secrecy Act and sanctions tips, and a UK appeal tribunal said litigants in person cannot outsource their appeals to AI. In Finland, investigators are examining electronics probably recovered from the downed Kh-101 missile. The full edition gives each development’s status, why it matters and its sources, and how today’s stories connect. Scroll within the viewer to page through it, or use the download link to open the PDF on its own. ComplexDiscovery Daily Signal – 28 Dec 2026 – revised 3 If the edition does not display on your device, use the download link. The ComplexDiscovery Daily Signal is a ComplexDiscovery O&Uuml; summary of selected public developments in its areas of interest: cybersecurity, information governance and eDiscovery. It is representative of ComplexDiscovery’s daily tracking and is not all-inclusive. Each edition opens with Today in brief, Today’s priorities and At a glance, followed by a full edition that explains what changed, why it matters, the status of each item and the dates to watch next. Each daily review checks about 200 public sources, including regulators, courts, government agencies, threat researchers, trade publications and Estonian and Finnish outlets. A development is included when its primary document, such as the ruling, filing or official notice, has been read in full, or when reports on it from at least two named news outlets have been read. An item that relies on a single outlet, or on a document read only in part, says so. Publication dates and key facts are checked against the cited sources before publication, and each item names its sources and notes any limits. This update is news analysis, not legal, security or investment advice, and it endorses no provider. Errors found after distribution are corrected with a dated note. This update was researched and drafted with the assistance of generative AI and large language model technologies. It was published after human editing and human-in-the-loop editorial review.",
           "contentAuthor": "Rob Robinson",
@@ -87,18 +87,18 @@
           "sourceAuthor": "Rob Robinson",
           "sourceAccess": "unknown",
           "relevant": true,
-          "relevanceReason": "涉及法院对AI训练数据的禁令及AI相关执法、司法实践，属于法律AI监管与司法裁判的实质进展。",
+          "relevanceReason": "涉及法院对AI训练数据的禁令、AI相关执法与司法裁定，属于法律AI监管与司法实践的重大进展。",
           "isAggregatedSource": true
         },
         {
           "category": "insight",
-          "categoryReason": "文章主旨为律所如何适应AI推荐工具带来的可见性变化，属于行业趋势与实践观察，而非具体产品发布、技术评测或监管政策。",
+          "categoryReason": "主旨为律所如何适应AI推荐工具的行业趋势与实践建议，基于播客访谈，属于行业观察。",
           "date": "2026-12-28",
           "platform": "LegalTech Daily",
           "titleEn": "What AI Actually Knows About Your Law Firm: Lessons From 2026",
-          "titleZh": "AI究竟了解你的律所多少：来自2026年的经验教训",
+          "titleZh": "AI究竟了解你的律所多少：2026年的经验教训",
           "url": "https://www.legaltechdaily.com/2026/12/what-ai-actually-knows-about-your-law-firm-lessons-from-2026",
-          "summaryZh": "2026年第四季度，Counsel Cast播客持续探讨一个核心问题：律所是否曾向AI工具询问，在其执业领域内会推荐哪家律所。做法是打开常用AI工具，询问所在城市中处理特定案件类型的最佳律师是谁，并追问选择这些律所的原因。过去可见性意味着容易被搜索到，如今越来越多的人先让工具缩小名单再搜索；若工具不了解某律所，该律所便不会出现在名单上，这与排名是不同的问题。AI依赖他人对律所的评价，包括评论、提及和其他平台内容，YouTube即使由律所自行发布视频也被视为外部来源；律所博客仍重要，但只是输入之一，最强答案来自多个来源相互印证。Tyler Henn将Google Business Profile称为第零步，律所需回答是否在地址接待客户，虚拟律所或家庭办公室通常回答否，Google便会隐藏地址；诚实做法是展示真实且有人员办公的地点。设置界面只问几个问题，编辑界面则要求填写类别、服务、语言、营业时间和属性等全部字段。Tyler建议将资料类别对应执业领域，每个领域下设置具体服务页面，如卡车事故、狗咬伤或非正常死亡等案件类型；标题应说明做什么、在哪里做，而非空谈正义或未来。Jessica Aries提出“上下文层”概念，即律所的标准、声音、理想客户和卓越的书面描述；她举例说某商标业务建立过往申请及反馈数据库，将模式转化为每位律师提交前运行的标准，使原本存在于一位合伙人头脑中的判断成为全所资产。",
+          "summaryZh": "2026年第四季度，Counsel Cast播客与Tyler Henn、Mary Ann Bautista、Jessica Aries、Rachel Allen和Ben Holland等嘉宾对话，探讨AI工具如何获取律所信息、律所简介应包含什么，以及律所在下一个工具到来前应书面记录哪些标准，随后回顾全年内容。过去可见性意味着容易被搜索到，如今越来越多人先让AI工具缩小名单再搜索；若工具不了解你的律所，即使工作质量再高也不会出现在推荐中。这与排名不同，律所可能排名靠前却仍不在AI答案里。AI倾向依赖非律所自有内容，如评论、提及和其他平台，YouTube即使由律所自己发布也被视为外部来源；博客仍重要，但只是输入之一，最强答案来自多个来源相互印证。Tyler Henn称Google Business Profile是第零步，律所常忽略Google关于是否在地址接待客户的问题，虚拟律所或家庭办公室通常回答否，Google会隐藏地址；诚实做法是展示真实且有人员办公的地点。设置界面只问几个问题，编辑界面则要求填写类别、服务、语言、营业时间和属性等全部信息。Tyler建议将简介类别对应执业领域，每个领域下为卡车事故、狗咬、非正常死亡等具体服务建立页面；标题应说明做什么、在哪里做，而非空谈正义或未来。Jessica Aries提出“上下文层”概念，即律所的标准、声音、理想客户和对卓越的书面描述；她举例说，一个商标业务建立过往申请及反馈的数据库，将模式转化为每位律师提交前运行的标准，使原本存在于一位合伙人头脑中的判断成为全所共享。Jessica还警告“软幻觉”，即听起来像合伙人写的但没有来源的句子，规则是答案越自信越要查找来源。",
           "bodyHtml": "<p data-e-type=\"widget\" data-id=\"d4caa76\" data-interaction-id=\"d4caa76\">Most law firms have never asked an AI tool who it would recommend for their practice area. It takes about a minute. Open your favorite tool, ask who the best lawyer is for your case type in your city, then ask why it chose those firms. Whether your firm shows up in that answer is the question the fourth quarter of Counsel Cast kept returning to.</p>\n<p data-e-type=\"widget\" data-id=\"24007603\" data-interaction-id=\"24007603\">This quarter, I talked with Tyler Henn, Mary Ann Bautista, Jessica Aries, Rachel Allen and Ben Holland. Their conversations covered where AI gets its information, what a firm&rsquo;s profile has to say, and what a firm should write down before the next tool arrives. Then I went back through the whole year.</p>\n<h3 data-e-type=\"widget\" data-id=\"44638f0e\" data-interaction-id=\"44638f0e\">Why this matters now</h3>\n<p data-e-type=\"widget\" data-id=\"4533f407\" data-interaction-id=\"4533f407\">Visibility used to mean being easy to find. Someone searched, your name came up, and they called. Now a growing share of people ask a tool to narrow the list before they search at all. If the tool does not know your firm, you are not on the list, no matter how good your work is.</p>\n<p data-e-type=\"widget\" data-id=\"424e7c77\" data-interaction-id=\"424e7c77\">That is a different problem from ranking. A firm can rank well and still be missing from the answer. The question to ask is not only where you appear, but what the tools understand about you.</p>\n<h3 data-e-type=\"widget\" data-id=\"187d6e61\" data-interaction-id=\"187d6e61\">AI relies on what others say about you</h3>\n<p data-e-type=\"widget\" data-id=\"b512793\" data-interaction-id=\"b512793\">Mary Ann Bautista put it plainly. AI tools tend to lean on content that is not yours. A blog post is you talking about you. The rest of the web, including reviews, mentions, and platforms other people use, is where comparisons happen. YouTube falls into that category even when you publish the video yourself, because the tool treats it as a source outside your own site.</p>\n<p data-e-type=\"widget\" data-id=\"3b9db70d\" data-interaction-id=\"3b9db70d\">Your blog still matters. Mary Ann was clear about that. It feeds the system. But it is one input, and the strongest answers come from several places agreeing with each other.</p>\n<h3 data-e-type=\"widget\" data-id=\"18bb0b92\" data-interaction-id=\"18bb0b92\">Start with your Google Business Profile</h3>\n<p data-e-type=\"widget\" data-id=\"58c44430\" data-interaction-id=\"58c44430\">Tyler Henn calls the Google Business Profile step zero. Without one, local search does not count for much. The detail most firms miss is the question Google asks about whether you serve clients at your address. A virtual firm or a home office will usually answer no, and Google then hides the address.</p>\n<p data-e-type=\"widget\" data-id=\"35ab7456\" data-interaction-id=\"35ab7456\">The honest fix is to show a real, staffed location. For most firms, that means an office or a suite with its own number. If you are not able to do that, expect weaker local visibility and plan around it.</p>\n<p data-e-type=\"widget\" data-id=\"739f33a9\" data-interaction-id=\"739f33a9\">Then go through the edit screen. The setup asks a few questions and stops. The edit screen asks for far more: categories, services, languages, hours and attributes. Answer every one, including the ones that do not seem to apply. A finished profile tells Google that someone read the questions.</p>\n<h3 data-e-type=\"widget\" data-id=\"5c0eb96f\" data-interaction-id=\"5c0eb96f\">Match your service pages to the case</h3>\n<p data-e-type=\"widget\" data-id=\"c815281\" data-interaction-id=\"c815281\">Tyler&rsquo;s structure is simple. Your profile categories are your practice areas, and each practice area has pages for the specific services underneath it. For a law firm, that means case types, such as truck accidents, dog bites or wrongful death.</p>\n<p data-e-type=\"widget\" data-id=\"7e48dfa5\" data-interaction-id=\"7e48dfa5\">Most firms write a headline about justice or the future. It sounds nice, and it tells Google nothing. Say what you do and where you do it. People also search differently now. They describe the whole situation: the car, the injury, and the fact that they have no idea what happens next. If your site never says that you handle that kind of case, the tool has nothing to match. The goal is to answer the question the visitor came with. If they leave quickly, that tells Google the page is not working.</p>\n<h3 data-e-type=\"widget\" data-id=\"71f7db01\" data-interaction-id=\"71f7db01\">Build the foundation before the tools</h3>\n<p data-e-type=\"widget\" data-id=\"53ad22c3\" data-interaction-id=\"53ad22c3\">Jessica Aries opened her conversation by making a plain point. AI is sold as a time saver, but it only makes good work better if the good work is already there. Her term for the missing piece is a context layer: your standards, your voice, your ideal client, and a written description of what great looks like.</p>\n<p data-e-type=\"widget\" data-id=\"4eab3a8\" data-interaction-id=\"4eab3a8\">Most firms skip that step. They jump straight into asking questions and then wonder why the answers feel generic. Jessica gave a clear example. A trademark practice built a database of its past applications and the feedback each one received. It turned those patterns into a standard that every lawyer runs before filing. The judgment that used to sit in one partner&rsquo;s head now belongs to the whole firm.</p>\n<h3 data-e-type=\"widget\" data-id=\"6f798b4\" data-interaction-id=\"6f798b4\">Watch for soft hallucinations</h3>\n<p data-e-type=\"widget\" data-id=\"250ee26f\" data-interaction-id=\"250ee26f\">The risk most lawyers miss is not the obvious fake case. Jessica calls the other kind a soft hallucination, a sentence that sounds exactly like a partner wrote it and comes with no source. Her rule is simple. When an answer sounds confident, go and find the source.</p>\n<h3 data-e-type=\"widget\" data-id=\"16174829\" data-interaction-id=\"16174829\">What the year taught us</h3>\n<p data-e-type=\"widget\" data-id=\"54b39bef\" data-interaction-id=\"54b39bef\">Each quarter of 2026 had its own question, and together they make one pattern. In the first quarter, the theme was credibility, built through clarity and connection and proven through consistency. In the second, the conversation was about AI and modernization, and how to evolve without losing your strategy. In the third, we asked why firms that are easy to find still don&rsquo;t get hired, because being found and being chosen are different things. In the fourth, the answer was the foundation. AI can only recommend what has been written down about your firm, in a place it can read.</p>\n<p data-e-type=\"widget\" data-id=\"54d2b457\" data-interaction-id=\"54d2b457\">The firms that do well with each new tool are the ones that know what they stand for. The tools support that strategy. They do not replace it.</p>\n<h3 data-e-type=\"widget\" data-id=\"7c0ea058\" data-interaction-id=\"7c0ea058\">Three things to do this week</h3>\n<p data-e-type=\"widget\" data-id=\"62a70c20\" data-interaction-id=\"62a70c20\">First, open your Google Business Profile and answer every field.</p>\n<p data-e-type=\"widget\" data-id=\"25107af5\" data-interaction-id=\"25107af5\">Second, write down the case types you want more of, and check whether your site names them in plain words.</p>\n<p data-e-type=\"widget\" data-id=\"29eca4b3\" data-interaction-id=\"29eca4b3\">Third, write one page of standards: who you serve, how you sound, and what great looks like. Put it where your tools can read it.</p>\n<p data-e-type=\"widget\" data-id=\"535baf29\" data-interaction-id=\"535baf29\">If you want the full conversations behind these points, listen to the Counsel Cast Compendium here: {INSERT EPISODE LINK}</p>",
           "bodyText": "Most law firms have never asked an AI tool who it would recommend for their practice area. It takes about a minute. Open your favorite tool, ask who the best lawyer is for your case type in your city, then ask why it chose those firms. Whether your firm shows up in that answer is the question the fourth quarter of Counsel Cast kept returning to.\n\nThis quarter, I talked with Tyler Henn, Mary Ann Bautista, Jessica Aries, Rachel Allen and Ben Holland. Their conversations covered where AI gets its information, what a firm&#8217;s profile has to say, and what a firm should write down before the next tool arrives. Then I went back through the whole year.\n\nWhy this matters now Visibility used to mean being easy to find. Someone searched, your name came up, and they called. Now a growing share of people ask a tool to narrow the list before they search at all. If the tool does not know your firm, you are not on the list, no matter how good your work is.\n\nThat is a different problem from ranking. A firm can rank well and still be missing from the answer. The question to ask is not only where you appear, but what the tools understand about you.\n\nAI relies on what others say about you Mary Ann Bautista put it plainly. AI tools tend to lean on content that is not yours. A blog post is you talking about you. The rest of the web, including reviews, mentions, and platforms other people use, is where comparisons happen. YouTube falls into that category even when you publish the video yourself, because the tool treats it as a source outside your own site.\n\nYour blog still matters. Mary Ann was clear about that. It feeds the system. But it is one input, and the strongest answers come from several places agreeing with each other.\n\nStart with your Google Business Profile Tyler Henn calls the Google Business Profile step zero. Without one, local search does not count for much. The detail most firms miss is the question Google asks about whether you serve clients at your address. A virtual firm or a home office will usually answer no, and Google then hides the address.\n\nThe honest fix is to show a real, staffed location. For most firms, that means an office or a suite with its own number. If you are not able to do that, expect weaker local visibility and plan around it.\n\nThen go through the edit screen. The setup asks a few questions and stops. The edit screen asks for far more: categories, services, languages, hours and attributes. Answer every one, including the ones that do not seem to apply. A finished profile tells Google that someone read the questions.\n\nMatch your service pages to the case Tyler&#8217;s structure is simple. Your profile categories are your practice areas, and each practice area has pages for the specific services underneath it. For a law firm, that means case types, such as truck accidents, dog bites or wrongful death.\n\nMost firms write a headline about justice or the future. It sounds nice, and it tells Google nothing. Say what you do and where you do it. People also search differently now. They describe the whole situation: the car, the injury, and the fact that they have no idea what happens next. If your site never says that you handle that kind of case, the tool has nothing to match. The goal is to answer the question the visitor came with. If they leave quickly, that tells Google the page is not working.\n\nBuild the foundation before the tools Jessica Aries opened her conversation by making a plain point. AI is sold as a time saver, but it only makes good work better if the good work is already there. Her term for the missing piece is a context layer: your standards, your voice, your ideal client, and a written description of what great looks like.\n\nMost firms skip that step. They jump straight into asking questions and then wonder why the answers feel generic. Jessica gave a clear example. A trademark practice built a database of its past applications and the feedback each one received. It turned those patterns into a standard that every lawyer runs before filing. The judgment that used to sit in one partner&#8217;s head now belongs to the whole firm.\n\nWatch for soft hallucinations The risk most lawyers miss is not the obvious fake case. Jessica calls the other kind a soft hallucination, a sentence that sounds exactly like a partner wrote it and comes with no source. Her rule is simple. When an answer sounds confident, go and find the source.\n\nWhat the year taught us Each quarter of 2026 had its own question, and together they make one pattern. In the first quarter, the theme was credibility, built through clarity and connection and proven through consistency. In the second, the conversation was about AI and modernization, and how to evolve without losing your strategy. In the third, we asked why firms that are easy to find still don&#8217;t get hired, because being found and being chosen are different things. In the fourth, the answer was the foundation. AI can only recommend what has been written down about your firm, in a place it can read.\n\nThe firms that do well with each new tool are the ones that know what they stand for. The tools support that strategy. They do not replace it.\n\nThree things to do this week First, open your Google Business Profile and answer every field.\n\nSecond, write down the case types you want more of, and check whether your site names them in plain words.\n\nThird, write one page of standards: who you serve, how you sound, and what great looks like. Put it where your tools can read it.\n\nIf you want the full conversations behind these points, listen to the Counsel Cast Compendium here: {INSERT EPISODE LINK}",
           "contentAuthor": "Conroy Creative Counsel Staff",
@@ -106,12 +106,62 @@
           "sourceAuthor": "Conroy Creative Counsel Staff",
           "sourceAccess": "accessible",
           "relevant": true,
-          "relevanceReason": "文章讨论AI工具如何影响律所可见性与客户获取，涉及律师营销、AI推荐机制及律所管理实践，属于法律行业观察范畴。",
+          "relevanceReason": "文章讨论AI工具如何推荐律所及律所应如何优化信息以被AI识别，涉及法律行业营销与AI实践，属于行业观察范畴。",
           "isAggregatedSource": true
         }
       ],
       "research": [],
       "policy": [
+        {
+          "category": "policy",
+          "categoryReason": "主旨为人工智能专门立法的审议程序、草案框架与治理规则，核心是立法与监管制度。",
+          "discovery": {
+            "method": "web-search",
+            "providers": [
+              "exa"
+            ],
+            "queries": [
+              "cn-industry-8"
+            ],
+            "publicationEvidence": [
+              {
+                "date": "2026-12-28",
+                "text": "来源：网易频道：新闻发布：2026-12-28 21:52约 1157 字 · 阅读需 4 分钟编审：梁景初",
+                "method": "header_date",
+                "source": "search_content"
+              }
+            ],
+            "sourceCoverage": {
+              "kind": "outside_fixed_sources",
+              "host": "jdz.quxian.gov.cn"
+            },
+            "editorial": {
+              "status": "accept",
+              "sourceForm": "article",
+              "requiresPrimaryVerification": false,
+              "title": "中国人工智能立法开启审议程序，提升安全治理能力",
+              "reason": "报道《人工智能法（草案）》2026年12月28日提请十四届全国人大常委会第二十六次会议初次审议，属立法程序实质进展；正文明确草案性质（初次审议、6章81条、发改委起草）、主要制度框架（分级分类治理、关键人工智能特别规定、法律责任）及后续一审后修改征求意见程序，符合法规政策与标准方向。需注意：草案尚未通过，非现行法；文中提及的《人工智能科技伦理审查与服务办法》《人工智能拟人化互动服务管理暂行办法》为背景引述，未展开。",
+              "kind": "article",
+              "region": "cn",
+              "theme": "法规政策与标准"
+            }
+          },
+          "date": "2026-12-28",
+          "platform": "jdz.quxian.gov.cn",
+          "titleEn": "中国人工智能立法开启审议程序，提升安全治理能力",
+          "titleZh": "中国人工智能立法开启审议程序，提升安全治理能力",
+          "url": "https://jdz.quxian.gov.cn/news/31281.html",
+          "summaryZh": "据新华社报道，12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，意味着中国人工智能监管将从“分散规章”走向全局性“专门立法”。草案由国家发展改革委起草，知情人士称其目前是“定框架”“四梁八柱”，经过较长时间研究并数次调整，主要是提升安全治理能力。\n\n人工智能法是我国人工智能领域的基础性、综合性立法，草案共6章81条，从发展、治理和国际合作等方面作出规定，并为各行业应用发展预留制度空间。草案明确坚持统筹发展和安全，建立人工智能协调机制，构建覆盖全生命周期的安全风险防治体系；加强全链条创新能力建设和全要素生态培育；建立分级分类治理机制及动态适应的监管体系，提出伦理准则和安全治理一般规定，对关键人工智能治理作出特别规定；推动构建各国广泛参与的全球规则体系；对不履行安全义务、导致安全风险或严重后果以及危害人工智能自身安全等行为明确法律责任。根据立法程序，草案初审后还需经历修改与征求意见阶段。此前2026年5月22日，国家发展改革委新闻发言人李超表示，发改委正在开展人工智能立法研究，并已会同相关部门出台《人工智能科技伦理审查与服务办法》《人工智能拟人化互动服务管理暂行办法》等文件；2026年3月9日，全国人大常委会委员长赵乐际在工作报告中提到加强人工智能等领域立法研究。",
+          "bodyHtml": "",
+          "bodyText": "中国人工智能立法开启审议程序，提升安全治理能力\n\n来源：网易频道：新闻发布：2026-12-28 21:52约 1157 字 · 阅读需 4 分钟编审：梁景初\n\n这意味着，经过多年酝酿与探讨，中国人工智能监管将从“分散规章”走向全局性“专门立法”\n\n据新华社报道，12月28日，《中华人民共和国人工智能法（草案）》（下称人工智能法草案）提请十四届全国人大常委会第二十六次会议初次审议。\n\n这意味着，经过多年酝酿与探讨，中国人工智能监管将从“分散规章”走向全局性“专门立法”。\n\n两位了解该立法进展的人士向《财经》表示，人工智能法草案由国家发展改革委起草。其中一位人士称目前草案是“定框架”“四梁八柱”。另一位人士则称，该草案已经经过了较长时间的研究，也作了数次调整，主要是提升安全治理能力。\n\n据新华社报道，人工智能法是我国人工智能领域的基础性、综合性立法，立足人工智能发展形势、国内治理需求和全球治理能力建设，全面阐释自主创新、应用牵引、生态协同、开放共赢、安全可控的中国特色人工智能发展之路，保障人工智能以人为本、向上向善、造福人类，向全球贡献人工智能治理中国方案。\n\n人工智能法草案从人工智能发展、治理和国际合作等方面作出规定，同时为人工智能在各行业应用发展预留制度空间，共6章81条。\n\n草案主要规定了以下内容：\n\n一是明确总体要求。强调人工智能发展和治理工作坚持统筹发展和安全，明确国家建立人工智能协调机制，完善高效协同的人工智能创新体系，构建覆盖人工智能全生命周期的安全风险防治体系。\n\n二是促进人工智能发展。加强全链条创新能力建设和全要素生态培育，科学评估并积极应对人工智能对社会的影响，促进人工智能技术研发、应用推广和产业发展。\n\n三是加强人工智能治理。建立分级分类治理机制以及科学有效、动态适应的监管体系，提出人工智能伦理准则和安全治理的一般规定，对关键人工智能的治理作出特别规定。\n\n四是推动人工智能国际合作。提出构建各国广泛参与、公正合理的人工智能全球规则体系，加强国际交流与合作，并明确必要措施。\n\n五是明确法律责任。对不履行安全义务、导致安全风险或者严重后果以及从事危害人工智能自身安全等行为，明确法律责任。\n\n根据中国立法程序，人工智能法草案在首次提请全国人大常委会会议审议后，还需经历一审后的修改与征求意见阶段，全国人大相关专门委员会将结合意见进行修改，形成草案修改稿。\n\n此前2026年5月22日举行的月度新闻发布会，国家发展改革委政策研究室副主任、委新闻发言人李超在回答新技术对安全监管的新要求时提到，发改委正在开展人工智能立法研究，强化安全治理能力建设，推动人工智能朝着有益、安全、公平的方向健康有序发展。\n\n李超还表示，此前，国家发展改革委已会同相关部门出台《人工智能科技伦理审查与服务办法》《人工智能拟人化互动服务管理暂行办法》等政策文件。\n\n2026年3月9日，在十四届全国人大四次会议第二次全体会议上，全国人大常委会委员长赵乐际在工作报告中提到，加强人工智能等领域立法研究。\n\n题图来源｜视觉中国\n\n值班邮箱：support@quxian.gov.cn\n\n© 2026 渠县日报网 (jdz.quxian.gov.cn)全天候多频道公开资讯整理与发布备案号：蜀ICP备13001287号-1",
+          "contentAuthor": "",
+          "sourceUrl": "",
+          "sourceAuthor": "",
+          "sourceAccess": "unknown",
+          "relevant": true,
+          "relevanceReason": "中国人工智能法草案首次提请全国人大常委会审议，属AI立法与监管规则的实质进展，直接关系法律专业人士。",
+          "isAggregatedSource": false
+        },
         {
           "category": "policy",
           "categoryReason": "文章主旨为《中华人民共和国人工智能法（草案）》提请全国人大常委会初次审议，核心是AI立法与治理规则，属于政策监管范畴。",
@@ -536,6 +586,57 @@
       ],
       "research": [],
       "policy": [
+        {
+          "category": "policy",
+          "categoryReason": "主旨为国家数据局研究出台促进词元生产供给的相关政策并构建计量计费、质量评测标准体系，属AI相关监管规则与政策部署。",
+          "discovery": {
+            "method": "web-search",
+            "providers": [
+              "exa"
+            ],
+            "queries": [
+              "cn-industry-12"
+            ],
+            "publicationEvidence": [
+              {
+                "date": "2026-12-26",
+                "text": "- 2026.12.26",
+                "method": "header_date",
+                "source": "search_content"
+              }
+            ],
+            "sourceCoverage": {
+              "kind": "fixed_source",
+              "host": "nda.gov.cn",
+              "source": "国家数据局"
+            },
+            "editorial": {
+              "status": "accept",
+              "sourceForm": "article",
+              "requiresPrimaryVerification": false,
+              "title": "央视新闻 | 国家数据局：研究出台相关政策促进词元生产供给",
+              "reason": "国家数据局明确将2027年定为“数智驱动 数据要素价值释放提升年”，并提出构建词元计量计费、质量评测标准体系，研究出台促进词元生产供给与流通服务的政策，并强调安全合规底线。这属于综合性政策，但包含具体制度安排与实施进展（标准体系、计量计费、政策研究），符合行业观察中AI立法、规则、标准方向，对数据要素市场、大模型供给与合规义务有实质影响。",
+              "kind": "article",
+              "region": "cn",
+              "theme": "法规政策与标准"
+            }
+          },
+          "date": "2026-12-26",
+          "platform": "www.nda.gov.cn",
+          "titleEn": "央视新闻 | 国家数据局：研究出台相关政策促进词元生产供给",
+          "titleZh": "央视新闻 | 国家数据局：研究出台相关政策促进词元生产供给",
+          "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226210353265162394_pc.html",
+          "summaryZh": "将2027年确定为“数智驱动 数据要素价值释放提升年”，进一步开辟词元作为数据要素价值释放的新路径。词元是大模型处理信息的最小信息单元。\n\n具体举措包括：推进词元高质量数据供给、高价值场景培育，加快构建词元计量计费、质量评测等标准体系；在国家发展改革委指导下，研究出台相关政策，促进词元生产供给，拓展词元服务消费，繁荣词元流通服务市场，守牢安全合规底线。此外，引导词元相关产业规范发展，坚决避免低质量重复建设。",
+          "bodyHtml": "",
+          "bodyText": "央视新闻 | 国家数据局：研究出台相关政策促进词元生产供给\n\n- 2026.12.26\n- 来源：央视新闻\n- [ 打印 ]\n\n 词元是大模型处理信息的最小信息单元。国家数据局负责人表示，将2027年确定为“数智驱动 数据要素价值释放提升年”，进一步开辟词元作为数据要素价值释放的新路径。\n\n 具体举措包括： \n\n- 推进词元高质量数据供给、高价值场景培育，加快构建词元计量计费、质量评测等标准体系；\n- 在国家发展改革委指导下，研究出台相关政策，促进词元生产供给，拓展词元服务消费，繁荣词元流通服务市场，守牢安全合规底线。\n\n 此外，引导词元相关产业规范发展，坚决避免低质量重复建设。 （总台央视记者 刘柏煊） \n\n附件：",
+          "contentAuthor": "",
+          "sourceUrl": "",
+          "sourceAuthor": "",
+          "sourceAccess": "unknown",
+          "relevant": true,
+          "relevanceReason": "国家数据局就词元数据供给、计量计费与质量评测标准体系及配套政策作出部署，属于AI数据要素领域的监管政策动向，对法律专业读者有制度观察价值。",
+          "isAggregatedSource": false
+        },
         {
           "category": "policy",
           "categoryReason": "文章主旨为国家标准《人工智能 大语言模型对齐能力评估》的发布信息，属于AI相关标准规则制定，符合政策分类。",
@@ -1693,17 +1794,67 @@
         {
           "date": "2026-12-23",
           "titleEn": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers",
-          "titleZh": "迈向最优的规则合规法律决策：将大型语言模型与数值求解器配对",
+          "titleZh": "面向最优合规法律决策：将大型语言模型与数值求解器配对",
           "url": "https://arxiv.org/abs/2612.38286v1",
           "authors": [
             "Ramy Atawia"
           ],
           "abstractEn": "Many legal decisions allocate a limited budget under hard rules: which patents to analyse for freedom to operate, which patents to maintain, which positions to take in a negotiation, which contracts to review in due diligence and which attorneys to staff. A decision is usable only if it satisfies every rule and makes the best use of the budget. We compare two ways of using a large language model (LLM) for such decisions: answering directly (LLM only) and translating each rule into a constraint for an exact mixed-integer solver (LLM + solver). We build a benchmark of 270 legal allocation problems with solver-certified optima, including clauses from contracts filed with the US Securities and Exchange Commission and impossible, paraphrased and implicit-rule briefs. With one commercial LLM, the LLM + solver met every rule and reached the optimum in 92.5% of runs (95% CI 89.9-95.1%), against at most 50.0% and 10.6% for the LLM only with three prompts of increasing engineering effort; a dual check that solves two independent translations reached 98.3%. Prompt engineering raised LLM only compliance by 13 points at 2.9 times the cost, whereas the solver with an untuned prompt added 49 points at 1.3 times the cost, and a code-only baseline without a solver reached 62.5% and 28.8%. The gap widens with the number of rules, and on impossible briefs the LLM + solver flagged the conflict in 95% of runs. The remaining errors are omitted or misread rules, which shifts the lawyer's role from checking the search to reviewing the translated rules.",
-          "abstractZh": "许多法律决策需要在硬性规则下分配有限预算：分析哪些专利的自由实施权、维持哪些专利、在谈判中采取哪些立场、在尽职调查中审查哪些合同以及为哪些律师配备人员。一个决策只有在满足每一条规则并最佳利用预算时才可用。我们比较了使用大型语言模型（LLM）进行此类决策的两种方式：直接回答（仅LLM）和将每条规则转化为精确混合整数求解器的约束（LLM+求解器）。我们构建了一个包含270个法律分配问题的基准，其最优解由求解器认证，包括来自美国证券交易委员会备案合同的条款以及不可能、改述和隐含规则的简报。使用一个商业LLM，LLM+求解器在92.5%的运行中满足每一条规则并达到最优（95%置信区间89.9-95.1%），而仅LLM在三种工程努力递增的提示下最多为50.0%和10.6%；双重检查求解两个独立翻译达到98.3%。提示工程将仅LLM的合规性提高了13个百分点，成本为2.9倍，而未调优提示的求解器增加了49个百分点，成本为1.3倍，无求解器的纯代码基线达到62.5%和28.8%。差距随着规则数量的增加而扩大，在不可能简报上，LLM+求解器在95%的运行中标记了冲突。剩余错误是遗漏或误读规则，这将律师的角色从检查搜索转变为审查翻译后的规则。",
+          "abstractZh": "许多法律决策需要在硬性规则下分配有限预算：分析哪些专利的自由实施权、维持哪些专利、在谈判中采取哪些立场、在尽职调查中审查哪些合同以及为哪些律师配备人员。一个决策只有在满足每一条规则并最佳利用预算时才可用。我们比较了使用大型语言模型（LLM）进行此类决策的两种方式：直接回答（仅LLM）和将每条规则转化为精确混合整数求解器的约束（LLM+求解器）。我们构建了一个包含270个法律分配问题的基准，其最优解经求解器认证，包括来自美国证券交易委员会备案合同的条款以及不可能、改述和隐含规则的简报。使用一个商业LLM，LLM+求解器在92.5%的运行中满足每条规则并达到最优（95%置信区间89.9-95.1%），而仅LLM在三种工程努力递增的提示下最高分别为50.0%和10.6%；双重检查求解两个独立翻译达到98.3%。提示工程将仅LLM的合规性提高了13个百分点，成本为2.9倍，而使用未调优提示的求解器增加了49个百分点，成本为1.3倍，无求解器的纯代码基线达到62.5%和28.8%。差距随着规则数量的增加而扩大，在不可能的简报上，LLM+求解器在95%的运行中标记了冲突。剩余错误是遗漏或误读规则，这将律师的角色从检查搜索转变为审查翻译后的规则。",
           "pdfUrl": "https://arxiv.org/pdf/2612.38286v1"
         }
       ],
       "policy": [
+        {
+          "category": "policy",
+          "categoryReason": "主旨为智能体安全团体标准的发布，属于AI安全标准与治理规则范畴。",
+          "discovery": {
+            "method": "web-search",
+            "providers": [
+              "anysearch"
+            ],
+            "queries": [
+              "cn-industry-11-open"
+            ],
+            "publicationEvidence": [
+              {
+                "date": "2026-12-23",
+                "text": "2026-12-23 18:01:06",
+                "method": "header_date",
+                "source": "direct_html"
+              }
+            ],
+            "sourceCoverage": {
+              "kind": "outside_fixed_sources",
+              "host": "jingjiribao.cn"
+            },
+            "editorial": {
+              "status": "accept",
+              "sourceForm": "article",
+              "requiresPrimaryVerification": false,
+              "title": "智能体安全团体标准发布",
+              "reason": "报道中国国际科技促进会发布《人工智能大模型智能体安全通用技术要求》（T/CI 1828-2026）团体标准，属AI治理规则与标准的具体制度进展，给出标准编号与发布机构，可作行业观察收录；后半段含360产品宣传，摘要仅取标准发布事实，产品部分不作入选依据。",
+              "kind": "article",
+              "region": "cn",
+              "theme": "法规政策与标准"
+            }
+          },
+          "date": "2026-12-23",
+          "platform": "www.jingjiribao.cn",
+          "titleEn": "智能体安全团体标准发布",
+          "titleZh": "智能体安全团体标准发布",
+          "url": "http://www.jingjiribao.cn/static/detail.jsp?id=709105",
+          "summaryZh": "近日，中国国际科技促进会发布《人工智能大模型 智能体安全通用技术要求》（T/CI 1828-2026）团体标准，为智能体安全开发与应用提供技术参考。该标准是此次发布的11项高质量数据集与智能体系列团体标准之一，由高校、科研院所及科技企业等共同参与研制，360结合一线实践经验，围绕智能体安全检测能力、通用技术等方面提出专业建议。\n\n随着大模型和智能体技术高速迭代，AI已具备自主联网、调用工具、跨系统执行任务等能力，一旦误判或受恶意诱导，可能造成重要文件误删、商业机密泄露甚至业务中断，防范智能体越权操作、行为失控成为全球AI安全治理的重要课题。360依托20余年安全大数据、威胁情报和攻防实战经验，践行“以模治模”理念，构建覆盖大模型、智能体及AI应用平台的全栈AI安全治理体系。其“紧箍宙”系统推出操作系统级智能体行为围栏，通过敏感文件控制、外部访问限制、关键操作拦截三道围栏，帮助企业为智能体单独设定操作权限，防范未经授权读取机密、访问恶意网站、删除重要文件等风险；依托自研安全大模型，还可识别恶意指令诱导和越权行为，提供从资产管理、风险防护到事件追溯的全流程保障。该系统已首批通过中国信通院“智能体安全护栏能力”评估，在金融、大型企业等重点行业陆续落地。",
+          "bodyHtml": "",
+          "bodyText": "智能体安全团体标准发布\n\n黄鑫\n\n2026-12-23 18:01:06\n\n近日，中国国际科技促进会发布《人工智能大模型　智能体安全通用技术要求》（T/CI　1828-2026）团体标准，为智能体安全开发与应用提供技术参考。\n\n据了解，该标准是此次发布的11项高质量数据集与智能体系列团体标准之一，由高校、科研院所及科技企业等共同参与研制。其中，360结合自身在智能体安全治理领域的一线实践经验，围绕智能体安全检测能力、通用技术等方面提出专业建议。\n\n随着大模型和智能体技术高速迭代，AI已具备自主联网、调用工具、跨系统执行任务等能力。一旦出现误判或受到恶意诱导，就可能造成重要文件误删、商业机密泄露，甚至业务中断。如何在充分释放AI生产力的同时，防范智能体越权操作、行为失控等风险，正成为全球AI安全治理面临的重要课题。\n\n据介绍，作为国内较早布局人工智能安全的企业，360依托20余年积累的安全大数据、威胁情报和攻防实战经验，践行“以模治模”的理念，构建了覆盖大模型、智能体及AI应用平台的全栈AI安全治理体系。\n\n针对智能体自主执行任务带来的安全风险，360智能体安全防护与管理系统“紧箍宙”推出操作系统级智能体行为围栏，帮助企业为智能体单独设定操作权限。通过敏感文件控制、外部访问限制、关键操作拦截三道围栏，防范AI未经授权读取企业机密、访问恶意网站、删除重要文件等风险。\n\n依托360自研安全大模型，“紧箍宙”还可识别恶意指令诱导和越权行为，为企业提供从智能体资产管理、风险防护到事件追溯的全流程安全保障。此前，该系统已首批通过中国信通院“智能体安全护栏能力”评估，在金融、大型企业等重点行业陆续落地。",
+          "contentAuthor": "",
+          "sourceUrl": "",
+          "sourceAuthor": "",
+          "sourceAccess": "unknown",
+          "relevant": true,
+          "relevanceReason": "涉及智能体安全团体标准的正式发布，属于AI安全治理规则与标准进展，对法律专业读者有参考价值。",
+          "isAggregatedSource": false
+        },
         {
           "category": "policy",
           "categoryReason": "文章主旨为OpenAI提出设立联邦AI监管机构的政策提案，并涉及美国立法与监管框架讨论，核心是规则与制度设计。",
@@ -3496,13 +3647,13 @@
         {
           "date": "2026-12-21",
           "titleEn": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
-          "titleZh": "形式化《巴比伦塔木德》：全法律语料库的双层内核验证与多轮共识",
+          "titleZh": "形式化《巴比伦塔木德》：全法律语料库上的双层内核验证与多轮共识",
           "url": "https://arxiv.org/abs/2612.35870v1",
           "authors": [
             "Bernardo Aceituno"
           ],
           "abstractEn": "Verifying normative reasoning across large, contested legal corpora requires formal guarantees that unconstrained language models cannot provide on their own, yet manual formalization rarely scales beyond isolated statutes or individual cases. Can we formalize an entire historical legal corpus inside a proof-checker kernel without introducing ungrounded axioms or collapsing genuine interpretive disputes into a single reading? This paper studies whole-corpus legal formalization through a two-layer architecture implemented in Lean 4 over the complete Babylonian Talmud. At the structural layer, we construct decidable canonical coordinate trees that verify pagination completeness, cross-reference integrity, and dialectical markers directly in the kernel. At the semantic layer, we encode legal doctrines inside closed, string-free decidable kernels whose opinion parameters explicitly represent competing rabbinic authorities, so that consistency, separation, and bilateral refutation are proved without custom axioms. To scale formalization from individual arguments to an entire canon while suppressing hallucinated mappings, we combine domain routing with three-pass provenance-checked consensus and extend the resulting kernels into a two-tier live verifier for natural-language legal queries. We validate this approach across all thirty-seven tractates of the Babylonian Talmud, revealing structural anomalies in the open link graph, compiling over three thousand consensus theorems across fourteen closed kernels, and confirming live bilateral verification across all four divisions of classical Jewish law.",
-          "abstractZh": "在大型、有争议的法律语料库中验证规范性推理，需要无约束语言模型自身无法提供的形式化保证，而手动形式化很少能扩展到孤立法规或个别案例之外。我们能否在证明检查器内核中形式化整个历史法律语料库，而不引入无根据的公理，也不将真正的解释性争议压缩为单一解读？本文通过在两千年历史的《巴比伦塔木德》全本上以Lean 4实现的双层架构，研究全语料库法律形式化。在结构层，我们构造可判定的规范坐标树，直接在内核中验证分页完整性、交叉引用完整性和辩证标记。在语义层，我们在封闭的、无字符串的可判定内核中编码法律学说，其意见参数明确表示相互竞争的拉比权威，从而无需自定义公理即可证明一致性、分离性和双边反驳。为了将形式化从单个论证扩展到整个经典，同时抑制幻觉映射，我们将领域路由与三轮来源检查共识相结合，并将所得内核扩展为用于自然语言法律查询的两层实时验证器。我们在《巴比伦塔木德》全部三十七个篇章中验证了该方法，揭示了开放链接图中的结构异常，在十四个封闭内核中编译了三千多个共识定理，并确认了在古典犹太法律所有四个分部中的实时双边验证。",
+          "abstractZh": "在大型、有争议的法律语料库中验证规范性推理，需要无约束语言模型自身无法提供的形式化保证，而人工形式化很少能扩展到孤立的法规或个别案例之外。我们能否在一个证明检查器内核中形式化整个历史法律语料库，而不引入无根据的公理，也不将真正的解释争议压缩为单一解读？本文通过一个在Lean 4中实现的、覆盖完整《巴比伦塔木德》的双层架构，研究全语料库的法律形式化。在结构层，我们构造可判定的规范坐标树，直接在内核中验证分页完整性、交叉引用完整性和辩证标记。在语义层，我们将法律教义编码在封闭的、无字符串的可判定内核中，其观点参数明确表示相互竞争的拉比权威，从而无需自定义公理即可证明一致性、分离性和双边反驳。为了将形式化从单个论证扩展到整个经典，同时抑制幻觉映射，我们将领域路由与三轮来源检查共识相结合，并将所得内核扩展为用于自然语言法律查询的两层实时验证器。我们在《巴比伦塔木德》全部三十七个篇章中验证了该方法，揭示了开放链接图中的结构异常，在十四个封闭内核中编译了三千多个共识定理，并确认了在古典犹太法律所有四个分部中的实时双边验证。",
           "pdfUrl": "https://arxiv.org/pdf/2612.35870v1"
         },
         {
@@ -3517,7 +3668,7 @@
             "Han Qin"
           ],
           "abstractEn": "Legal document review often requires classifying documents against a small, user-defined set of issues that varies by matter, making fixed-label supervised classifiers impractical. Large language models (LLMs) offer a flexible alternative, but the optimal prompting strategy remains unclear. We compare three strategies, each producing classification scores and written reasoning: (S1) a single multi-label prompt returning scores for all issues, selected labels, and an overall analysis; (S2) independent binary prompts for each issue, returning individual decisions, scores, and analyses; and (S3) a single structured prompt returning binary decisions, scores, and analyses for all issues. We evaluate these strategies on the full test splits of four public legal-domain datasets covering contract fairness, data privacy, human rights, and pandemic policy. Our evaluation considers classification accuracy, cost, latency, complete issue recovery for multi-label documents, performance on documents with no applicable issues, and score reliability. Results reveal clear trade-offs. S1 achieves the best overall classification performance and confidence calibration but is least effective at recovering all applicable issues in multi-label documents. S2 provides the most complete issue recovery but incurs substantially higher costs and produces less reliable scores. S3 offers a compromise, with performance generally between S1 and S2 while maintaining the same per-call cost as S1. These findings provide practical guidance for selecting LLM prompting strategies in legal issue-classification systems.",
-          "abstractZh": "法律文件审查通常需要根据一组小型的、用户定义的问题对文件进行分类，而这些问题因案件而异，使得固定标签的监督分类器不切实际。大型语言模型（LLMs）提供了一种灵活的替代方案，但最佳提示策略仍不明确。我们比较了三种策略，每种策略都产生分类分数和书面推理：（S1）单个多标签提示，返回所有问题的分数、选定的标签和整体分析；（S2）针对每个问题的独立二元提示，返回单个决策、分数和分析；（S3）单个结构化提示，返回所有问题的二元决策、分数和分析。我们在四个公共法律领域数据集的完整测试集上评估这些策略，涵盖合同公平性、数据隐私、人权和流行病政策。我们的评估考虑了分类准确性、成本、延迟、多标签文件的完整问题恢复、无适用问题文件的性能以及分数可靠性。结果揭示了明显的权衡。S1实现了最佳的整体分类性能和置信度校准，但在多标签文件中恢复所有适用问题的效果最差。S2提供了最完整的问题恢复，但成本显著更高且产生的分数可靠性较低。S3提供了一种折中方案，性能通常介于S1和S2之间，同时保持与S1相同的每次调用成本。这些发现为在法律问题分类系统中选择LLM提示策略提供了实用指导。",
+          "abstractZh": "法律文件审查通常需要根据因事项而异的一小组用户定义问题对文件进行分类，这使得固定标签的监督分类器不切实际。大型语言模型（LLM）提供了一种灵活的替代方案，但最佳提示策略仍不明确。我们比较了三种策略，每种策略都产生分类分数和书面推理：（S1）单个多标签提示，返回所有问题的分数、选定的标签和整体分析；（S2）针对每个问题的独立二元提示，返回单个决策、分数和分析；（S3）单个结构化提示，返回所有问题的二元决策、分数和分析。我们在涵盖合同公平性、数据隐私、人权和流行病政策的四个公共法律领域数据集的完整测试集上评估这些策略。我们的评估考虑了分类准确性、成本、延迟、多标签文件的完整问题恢复、无适用问题文件的性能以及分数可靠性。结果揭示了明显的权衡。S1实现了最佳的整体分类性能和置信度校准，但在多标签文件中恢复所有适用问题的效果最差。S2提供了最完整的问题恢复，但成本显著更高且产生的分数可靠性较低。S3提供了一种折中方案，性能通常介于S1和S2之间，同时保持与S1相同的每次调用成本。这些发现为在法律问题分类系统中选择LLM提示策略提供了实用指导。",
           "pdfUrl": "https://arxiv.org/pdf/2612.35133v1"
         },
         {
@@ -3533,7 +3684,7 @@
             "Kecheng Chen"
           ],
           "abstractEn": "Large language models (LLMs) hold promise for making legal consultation more accessible. In realistic legal consultation, however, user queries are often initially underspecified and incomplete, so legal experts must ask clarification questions over multiple turns to elicit missing legal facts. Since different answers can lead to substantially different legal reasoning and advice, existing benchmarks, which typically evaluate a single fixed scenario per case and report average-case metrics, obscure failures on consequential factual branches. Meanwhile, cloud-based LLMs achieve strong performance but incur high costs and privacy risks, whereas smaller local models are more affordable yet typically lack sufficient legal-reasoning capabilities. To address these gaps, we introduce LawBranch, a branch-aware Chinese civil-law benchmark comprising 1,500 human-verified cases and 5,399 factual branches. Further analysis reveals that both clarification and advice quality degrade consistently in multi-turn dialogue, while worst-branch reliability is at least 40% lower than the corresponding average-branch metric. We therefore propose Clarification-First Edge-Cloud Collaboration (CFCol), where a cloud agent handles clarification planning and legal advice generation, while an on-device agent and a memory manager are responsible for de-identification and dialogue coordination. Across diverse cloud and edge LLM instantiations, CFCol improves both clarification and advice performance, reduces cloud cost by at least 25%, and offers privacy advantages over cloud-only deployment.",
-          "abstractZh": "大型语言模型（LLM）有望使法律咨询更加普及。然而，在现实的法律咨询中，用户查询往往最初不够具体且不完整，因此法律专家必须通过多轮对话提出澄清问题，以获取缺失的法律事实。由于不同的回答可能导致截然不同的法律推理和建议，现有的基准测试通常对每个案例评估单一固定场景并报告平均情况指标，从而掩盖了在关键事实分支上的失败。与此同时，基于云的LLM虽然性能强大，但成本高昂且存在隐私风险，而较小的本地模型虽然更经济实惠，但通常缺乏足够的法律推理能力。为弥补这些差距，我们推出了LawBranch，一个分支感知的中文民法基准，包含1，500个经人工验证的案例和5，399个事实分支。进一步分析表明，在多轮对话中，澄清质量和建议质量均持续下降，而最差分支的可靠性至少比相应的平均分支指标低40%。因此，我们提出了澄清优先的边云协作（CFCol），其中云代理负责澄清规划和法律建议生成，而设备端代理和记忆管理器负责去标识化和对话协调。在多种云和边缘LLM实例中，CFCol提升了澄清和建议性能，将云成本降低至少25%，并相比纯云部署提供了隐私优势。",
+          "abstractZh": "大型语言模型（LLM）有望使法律咨询更加普及。然而，在现实的法律咨询中，用户查询往往最初不够具体且不完整，因此法律专家必须通过多轮对话提出澄清性问题，以获取缺失的法律事实。由于不同的回答可能导致显著不同的法律推理和建议，现有基准通常对每个案例评估单一固定场景并报告平均指标，从而掩盖了在关键事实分支上的失败。与此同时，基于云的LLM虽然性能强劲，但成本高且存在隐私风险，而较小的本地模型虽然更经济，却通常缺乏足够的法律推理能力。为弥补这些差距，我们推出了LawBranch，一个分支感知的中文民法基准，包含1,500个经人工验证的案例和5,399个事实分支。进一步分析表明，在多轮对话中，澄清质量和建议质量均持续下降，而最差分支的可靠性比相应的平均分支指标至少低40%。因此，我们提出了澄清优先的边云协作（CFCol），其中云代理负责澄清规划和法律建议生成，而设备端代理和记忆管理器负责去标识化和对话协调。在多种云和边缘LLM实例中，CFCol提升了澄清和建议性能，将云成本至少降低25%，并相比纯云部署提供了隐私优势。",
           "pdfUrl": "https://arxiv.org/pdf/2612.33931v1"
         }
       ],
@@ -3925,13 +4076,13 @@
             "Gia-Huy Thai"
           ],
           "abstractEn": "Vietnamese Legal Information Retrieval (LIR) is challenged by the implicit semantics of statutory provisions and the dense, non-linear topology of cross-references among articles. While Large Language Models (LLMs) demonstrate strong capabilities in semantic reranking, their direct deployment as rigid classifiers or judges frequently induces \"over-reasoning\" hallucinations and catastrophic recall degradation in multi-label scenarios. This paper introduces ViMELD, a Vietnamese Multi-view Enhanced Legal Decoupling framework. ViMELD orchestrates three specialized stages: (1) a Multi-View Hybrid Retriever integrating Sparse (BM25L), Dense vector embeddings, and a Citation Graph Attention Network (GAT) to capture article-level citation topology, achieving a strong Recall@30 of 97.65%; (2) a robust pointwise XGBoost Meta-Learner trained on structural, semantic, and cross-encoder uncertainty features; and (3) a Decoupled Late Fusion strategy, where Qwen3-8B operates as an independent additive Semantic Scorer under a calibrated margin selection threshold. By decoupling LLM reasoning from the statistical ranking backbone, ViMELD circumvents early-fusion data shift and hard-veto errors. Extensive experiments on the official ALQAC 2025 benchmark demonstrate the competitive performance of our framework: ViMELD achieves an F2-Macro score of 0.8996, outperforming the official 2nd and 3rd placed systems while offering a modular, training-efficient alternative to complex pairwise rerankers. Comprehensive 14-run ablations validate the individual contributions of graph propagation, uncertainty modeling, and decoupled late fusion.",
-          "abstractZh": "越南语法律信息检索（LIR）面临法条隐含语义以及条款间交叉引用密集且非线性拓扑结构的挑战。尽管大语言模型（LLM）在语义重排序方面展现出强大能力，但将其直接部署为刚性分类器或评判器，往往会在多标签场景中引发“过度推理”幻觉和灾难性的召回率下降。本文提出ViMELD，一个越南语多视图增强法律解耦框架。ViMELD协调三个专门阶段：（1）多视图混合检索器，集成稀疏检索（BM25L）、稠密向量嵌入和引用图注意力网络（GAT）以捕获条款级引用拓扑，实现97.65%的强Recall@30；（2）一个稳健的逐点XGBoost元学习器，基于结构、语义和交叉编码器不确定性特征进行训练；（3）一种解耦的后期融合策略，其中Qwen3-8B在经校准的边界选择阈值下作为独立的加性语义评分器运行。通过将LLM推理与统计排序主干解耦，ViMELD规避了早期融合的数据偏移和硬否决错误。在官方ALQAC 2025基准上的大量实验证明了我们框架的竞争性性能：ViMELD取得F2-Macro分数0.8996，优于官方第二名和第三名系统，同时为复杂的成对重排序器提供了一种模块化、训练高效的替代方案。全面的14次运行消融实验验证了图传播、不确定性建模和解耦后期融合各自的贡献。",
+          "abstractZh": "越南语法律信息检索（LIR）面临法条隐含语义以及条款间密集、非线性交叉引用拓扑的挑战。尽管大语言模型（LLM）在语义重排序方面展现出强大能力，但将其直接部署为刚性分类器或评判器，在多标签场景中常引发“过度推理”幻觉和灾难性的召回率下降。本文提出ViMELD，一个越南语多视图增强法律解耦框架。ViMELD协调三个专门阶段：（1）多视图混合检索器，集成稀疏检索（BM25L）、稠密向量嵌入和引用图注意力网络（GAT）以捕获条款级引用拓扑，实现97.65%的强Recall@30；（2）一个稳健的逐点XGBoost元学习器，基于结构、语义和交叉编码器不确定性特征进行训练；（3）解耦后期融合策略，其中Qwen3-8B在校准的边界选择阈值下作为独立的加性语义评分器运行。通过将LLM推理与统计排序主干解耦，ViMELD规避了早期融合的数据偏移和硬否决错误。在官方ALQAC 2025基准上的大量实验证明了我们框架的竞争力：ViMELD取得0.8996的F2-Macro分数，优于官方第二名和第三名系统，同时为复杂的成对重排序器提供了一种模块化、训练高效的替代方案。全面的14次运行消融实验验证了图传播、不确定性建模和解耦后期融合各自的贡献。",
           "pdfUrl": "https://arxiv.org/pdf/2612.32971v1"
         },
         {
           "date": "2026-12-20",
           "titleEn": "Vibe Lawyering: Investigating and Reimagining How Legal Laypersons Use AI Systems for Access to Justice",
-          "titleZh": "氛围律师：调查与重新构想法律外行如何利用人工智能系统实现司法救济",
+          "titleZh": "氛围律师：探究与重新构想法律外行如何利用人工智能系统实现司法救济",
           "url": "https://arxiv.org/abs/2612.32720v1",
           "authors": [
             "Ziheng Huang",
@@ -3939,7 +4090,7 @@
             "Tal August"
           ],
           "abstractEn": "AI systems offer an always-available, low-cost source of legal information and---increasingly---advice. Yet, little is known about how people use AI systems to navigate legal contexts, beyond recommendations not to do so. We conducted the first analysis, to our knowledge, to characterize legal laypersons' motivations, use cases, challenges, and strategies for using AI systems for legal aid. Our findings reveal that legal laypersons already report using AI systems for a variety of legal tasks, many of which may constitute legal advice (e.g., drafting court filings). We then interviewed 10 laypersons and 5 legal professionals on these findings to elicit preliminary considerations for designing AI legal aid systems to scaffold responsible use. Participants discussed the need to develop systems that account for diverse legal help-seeking behaviors and offer in-situ education on AI and legal literacy.",
-          "abstractZh": "人工智能系统提供了一种始终可用、低成本的法律信息来源，并且日益提供——法律建议。然而，除了不建议这样做的建议之外，人们对人们如何使用人工智能系统来应对法律情境知之甚少。据我们所知，我们进行了首次分析，以刻画法律外行使用人工智能系统获取法律援助的动机、使用场景、挑战和策略。我们的发现揭示，法律外行已经报告使用人工智能系统执行各种法律任务，其中许多可能构成法律建议（例如，起草法庭文件）。随后，我们基于这些发现采访了10名外行和5名法律专业人士，以引出设计人工智能法律援助系统以支持负责任使用的初步考量。参与者讨论了开发系统的必要性，这些系统需考虑多样化的法律求助行为，并提供关于人工智能和法律素养的情境化教育。",
+          "abstractZh": "人工智能系统提供了一种始终可用、低成本的法律信息来源，并且日益提供建议。然而，除了不建议这样做的建议之外，人们对人们如何使用人工智能系统来应对法律情境知之甚少。据我们所知，我们进行了首次分析，以刻画法律外行使用人工智能系统获取法律援助的动机、使用场景、挑战和策略。我们的发现揭示，法律外行已经报告使用人工智能系统执行各种法律任务，其中许多可能构成法律建议（例如起草法庭文件）。随后，我们基于这些发现采访了10名外行和5名法律专业人士，以引出设计人工智能法律援助系统以支持负责任使用的初步考量。参与者讨论了开发系统的必要性，这些系统需考虑多样化的法律求助行为，并提供关于人工智能和法律素养的情境教育。",
           "pdfUrl": "https://arxiv.org/pdf/2612.32720v1"
         }
       ],
@@ -6048,6 +6199,56 @@
       "date": "2026-12-15",
       "news": [
         {
+          "category": "insight",
+          "categoryReason": "文章主旨为法务部门在M&A中利用AI的合规实践与规定设计，属于行业观察与法律实务分析，而非产品发布、技术评测或立法政策本身。",
+          "discovery": {
+            "method": "web-search",
+            "providers": [
+              "anysearch"
+            ],
+            "queries": [
+              "global-industry-15"
+            ],
+            "publicationEvidence": [
+              {
+                "date": "2026-12-15",
+                "method": "publication_jsonld",
+                "text": "{\"@type\":\"NewsArticle\",\"datePublished\":\"2026-12-15T19:00:00+09:00\"}",
+                "source": "direct_html"
+              }
+            ],
+            "sourceCoverage": {
+              "kind": "outside_fixed_sources",
+              "host": "manegy.com"
+            },
+            "editorial": {
+              "status": "accept",
+              "sourceForm": "article",
+              "requiresPrimaryVerification": false,
+              "title": "M&AのAI活用における適法基準と機密管理",
+              "reason": "面向法务实务的实质分析文章，具体讨论M&A中生成AI使用的合法边界：NDA下AI事业者是否构成第三方披露、个人信息保护法下委托与跨境移转及云例外、金商法内幕交易规制的权限隔离、外部顾问的再委托与AI使用许可条款、输入日志保全与案件终结后数据删除证明。属于AI改变法务采购与执业责任、具体制度适用的行业观察，非单纯推广。",
+              "kind": "article",
+              "region": "global",
+              "theme": "法律行业与教育"
+            }
+          },
+          "date": "2026-12-15",
+          "platform": "www.manegy.com",
+          "titleEn": "M&AのAI活用における適法基準と機密管理",
+          "titleZh": "M&A中利用AI的合法标准与机密管理",
+          "url": "https://www.manegy.com/news/detail/18246/",
+          "summaryZh": "M&A实务中，为在有限审查期内精查目标企业披露的数千页合同、财务报表及劳务资料，生成式AI的应用迅速扩大。但处理非公开信息、客户数据及上市公司未公开重要事实时，可能引发违反保密协议、个人信息保护法问题及触犯内幕交易规制等重大法律风险。即使采用限制学习的法人版环境，若运营方访问权限或内部系统管理员浏览限制不充分，信息泄露风险仍存。法务负责人需确认三个合法标准：保密协议中AI事业者是否属于第三方披露；个人信息保护法下云服务例外与跨境转移规制；上市公司未公开重要事实的权限管理。规定设计上，应避免一律禁止，按机密级别分三档：公开信息无限制使用；经掩码处理资料在法人环境使用；未加工秘密信息原则禁止，例外需确认保密协议并构建专用环境。外部咨询公司合同须规定AI利用需事先书面同意，条件包括学习阻断、加密与访问限制、咨询公司自身与AI事业者签订保密协议，并明确信息泄露时咨询公司承担全部损害赔偿。信息系统中应记录用户识别信息、利用时间、输入指令及附件名称、终端信息，以防篡改形式保存，仅法务与信息系统负责人双方批准后可调查。案件终止或交易完成后，须删除AI环境内工作区及历史数据，保存删除完成记录，并向AI事业者取得备份残留期间及访问限制规格书，作为向卖方提交销毁证明的依据。",
+          "bodyHtml": "",
+          "bodyText": "M&AのAI活用における適法基準と機密管理\n\n経理\n\n財務\n\n法務\n\n経営企画\n\n弁護士\n\nM&A関連サービス\n\n契約書レビュー\n\n契約書管理\n\n公開日 2026.12.15\n\nM&A の現場では、対象企業から開示される数千ページにおよぶ契約書や財務諸表、労務関連資料を限られた検討期間内に精査するため、生成AIを活用する動きが急速に広がっています。\n\nしかし、買収対象企業の非公開情報や顧客データ、上場企業の未公表重要事実を扱う取引においては、業務効率化を優先するあまり、秘密保持契約の違反や個人情報保護法上の問題、インサイダー取引規制への抵触といった重大な法的リスクを招く懸念が伴います。\n\n特に、学習利用が制限された法人向けの環境であっても、運営事業者側のアクセス権限や社内システム管理者の閲覧制限が不十分であれば、情報漏洩の危険性は拭えません。\n\n本稿では、法務部門の責任者が現場の推進力を損なわずに適法性と機密性を担保するための具体的な判断基準をはじめ、 推進部門や外部の助言会社と対立しない社内規定の設計手法 、さらに 情報システム部門と連携して進める履歴管理および破棄実務の要点 を整理します。\n\n★記事のポイント★\n\n・学習制限済みの法人向け環境であっても、秘密保持契約における第三者開示の定義や、情報システム管理者のログ閲覧権限の所在によって契約違反となるリスクが存在する\n\n・個人情報や未公表重要事実を含む資料の投入では、情報のマスキング処理とアクセス権限の厳格な分離を前提に、利用可能な情報水準を段階的に定める規定設計が有効である\n\n・紛争時の立証や破談後の保全に向け、利用者の入力履歴の保全要件と、AI事業者および外部委託先からデータ消去の証跡を取得する手続きを事前に整備する必要がある\n\n関連お役立ち資料\n\nリチェック導入事例集-法改正・法令遵守対応編-（PR）\n\n契約書のリーガルチェックの重要性と6つのチェックポイント（PR）\n\n契約書チェック（契約審査）の重要性とチェックを行う際のポイント（PR）\n\n[ 目次 ]\n\n資料精査の効率化に伴う機密漏洩リスク\n\n現場が閲覧制限を迂回しAIへ読み込ませる背景\n\nM&Aにおける事業や財務、 労務DD の精査は、限られた検討期間内に膨大な契約書や議事録、人事労務資料を読み解き、潜在的な偶発債務や事業上の懸念点を洗い出す作業です。\n\n経営企画や事業開発、さらには人事・法務の担当者は、売り手側から提示される厳しい回答期限に追われるなかで、条項の要約やリスク抽出を瞬時に行える生成AIに強い魅力を感じます。\n\n現場で深刻化しているのは、情報システム部門や法務部門の承認を経ずに、担当者が個人のアカウントや無償版の対話型AIツールへ機密資料を読み込ませる行為です。\n\nさらに、売り手側が用意した仮想データルーム上でダウンロードや印刷が制限されている資料であっても、画面のスクリーンショットを撮影して画像認識機能を備えたAIに読み込ませる事例や、テキストを手作業で転記して要約させる事例が発生しています。\n\n担当者の多くは期限内に業務を完遂したいという善意から行動しており、結果として機密保持の境界を越えてしまう実態があります。\n\n学習制限済みの法人向け環境でも残る懸念\n\n無断利用を防ぐ対策として、入力データがAIの機械学習に再利用されない法人向け契約環境を導入する企業が増えています。\n\nしかし、学習利用の遮断設定が完了していても、M&A実務における機密管理の観点からは依然として複数の懸念が残ります。\n\n第一に、 システム上の保管場所と運営事業者によるアクセス権限の問題 です。\n\n入力された情報が学習に使われないとしても、不正利用の監視やシステム障害の調査を目的として、AI事業者のサーバー上に一定期間データが一時保存され、事業者の技術者が閲覧できる仕様になっている場合があります。\n\nそのため、標準的なWeb規約だけでなく、個別のエンタープライズ契約やデータ処理契約（DPA）において、人的アクセスが完全に遮断されているか個別に精査する必要があります。\n\n第二に、 社内における情報隔離の不備 です。\n\nM&A案件は社内のごく限られた関係者のみで進める極秘事項ですが、全社共通のAI管理基盤を利用している場合、情報システム部門のシステム管理者が全社員の入力履歴や添付ファイルを閲覧できる設定になっていることがあります。\n\nインサイダー取引防止規程の観点からも、案件の非関与者が管理権限を通じて未公表の買収計画を把握できる状態は、重大なコンプライアンス違反に直結するリスクを抱えています。\n\nあわせて読みたい\n\n【令和8年改正】無断生成AI利用リスクと法務対応\n\n「スクショで情報漏洩」を防ぐ規程設計｜懲戒処分とガイドラインの境界線\n\n令和8年改正金商法対応｜インサイダー取引防止規程・ガイドラインの改定実務\n\n法務責任者が確認すべき3つの適法基準\n\n秘密保持契約の開示対象にAI事業者は含まれるか\n\nM&Aの初期段階で締結する 秘密保持契約 では、受領した秘密情報を第三者へ開示することを原則として禁止しています。\n\n例外的に開示が認められる範囲は、自社の役員・従業員および弁護士や公認会計士などの外部専門家に限定されるのが通例です。\n\nここで精査すべき論点は、 クラウド上のAI基盤へ機密情報を送信する行為が、秘密保持契約上の第三者開示に該当するか否か です。\n\nAI事業者が単なる情報処理のインフラを提供する道具に過ぎず、事業者が情報の内容を閲覧・利用しない契約条件であれば、社内のサーバーやクラウドストレージへ保管するのと同様に第三者開示には当たらないと解釈する余地があります。\n\n一方で、AI事業者の利用規約において、サービス改善や不正監視のために事業者の従業員が入力データにアクセスする権利が留保されている場合は、第三者への開示とみなされ契約違反を問われる可能性が高まります。\n\n法人向け契約の約款を確認し、事業者の人的アクセスが排除されているか、あるいは秘密保持契約の条項に情報処理システムの利用を許容する文言を盛り込めるかを判断する必要があります。\n\n個人情報を含む資料の投入と法令上の論点\n\n精査対象の資料には、対象企業の従業員の雇用契約書、人事評価データ、顧客リスト、取引先担当者の氏名など、多数の個人情報が含まれています。\n\nこれらをAIへ投入する際は、個人情報保護法における個人データの取扱いの委託および越境移転の規制を確認しなければなりません。\n\n個人情報保護委員会のQ&A等で示される「クラウド例外」の考え方に基づき、契約条項やアクセス制御によってAI事業者が入力された個人データを取り扱わない仕組みが担保されていれば、個人データの提供や委託には該当しないと整理できます。\n\nしかし、事業者がデータの保存や処理に関与する形態をとる場合は、AI事業者への業務委託として適切な監督義務を果たさなければなりません。\n\nさらに実務上見落としがちなのが、 AIの計算処理を行うサーバーの所在地 です。\n\n国内の法人と契約していても、実際のデータ処理が海外のクラウド基盤で行われる仕様であれば、個人情報保護法上の「外国にある第三者への提供」に関する規制に該当しないかの法的な整理が別途必要となります。\n\n特に人事労務関係の資料には、健康診断結果や懲戒歴といった要配慮個人情報が含まれるケースも少なくありません。\n\nこれらをAIで分析する際は、氏名や住所、社員番号などの個人識別情報をあらかじめ削除または記号に置換したうえで投入する運用を徹底すべきです。\n\n参照：個人情報保護委員会「 個人情報取扱事業者が、個人データを含む電子データを取り扱う情報システムに関して、クラウドサービス契約のように外部の事業者を活用している場合、個人データを第三者に提供したものとして、「本人の同意」（法第27条第１項柱書）を得る必要がありますか。または、「個人データの取扱いの全部又は一部を委託」（法第27条第５項第１号）しているものとして、法第25条に基づきクラウドサービス事業者を監督する必要がありますか。 」\n\n上場企業案件における未公表重要事実の権限管理\n\n買い手または売り手が上場企業である場合、 金融商品取引法上のインサイダー取引規制への配慮が不可欠 です。\n\nM&Aの決定や業務提携などの重要事実が公表される前に、社内関係者が情報を知る機会を最小限に抑える 厳格な情報管理体制を敷く必要があります 。\n\n法人向けAI環境をM&A業務に使用する場合、 当該案件のプロジェクトメンバーのみがアクセスできる専用の作業領域や権限設定を設けられるか が重要な判断基準となります。\n\n単なる運用上のルールだけでなく、システム上もM&Aに関与しない社内のシステム管理者が入力履歴を閲覧できない仕組みになっていることが、インサイダー取引防止や監査対応上の重要な防御線となります。\n\n案件ごとに独立した権限管理が可能であるかを確認し、システムの仕様上、管理者による閲覧制限がかけられない場合は、企業名や案件名を伏せた匿名状態でのみ利用を認めるなどの厳格な制限を設けなければなりません。\n\nあわせて読みたい\n\n「NDAだから安心」は大きな誤解？秘密保持契約で企業が見落とす“危険な条項”とは\n\nなぜ「AIが作成・リサーチした契約書案」の過信が重大なリーガルリスクを招くのか\n\n推進部門や外部委託先と対立しない規定設計\n\n一律禁止を避け投入可能な情報水準を定める方法\n\n情報漏洩を恐れるあまり、管理部門がM&A業務におけるAI利用を一律に禁止すると、推進部門は業務のスピードを維持するために隠れて利用するようになり、かえって統制が効かなくなります。\n\n現場との対立を避けながら実効性のある管理を行うには、情報の機密レベルに応じて投入可能な範囲を明確に区分する規定設計が有効です。\n\n具体的には、取り扱う情報を三つの水準に分類します。\n\n第一の水準は公開情報や業界動向の調査であり、これは制限なくAIの利用を認めます。\n\n第二の水準は、対象企業の企業名や固有名詞、金額、個人情報をすべて記号や仮称に置き換えたマスキング処理済みの資料です。\n\n契約書のひな形との差分比較や一般的なリスク条項の抽出などは、このマスキング処理を経ることで法人向け環境での利用を許可します。\n\n第三の水準は、未加工の秘密情報や未公表重要事実、個人情報を含む原本データです。\n\nこれらは原則としてAIへの投入を禁止し、例外的に利用する場合は秘密保持契約上の許容確認と専用環境の構築を条件とします。\n\nこのように利用可能な条件を具体的に示すことで、現場は安全な範囲内で効率化の恩恵を受けることができます。\n\n外部の助言会社との委託契約に盛り込む許容条件\n\nM&Aの実行にあたっては、財務アドバイザーやコンサルティング会社、監査法人などの外部委託先に資料の分析を依頼する場面が多くあります。\n\n自社で厳格なルールを設けていても、外部の助言会社が受領した秘密情報を独自の判断で外部のAIツールに投入してしまえば、自社が売り手に対して負っている秘密保持義務の違反となります。\n\n外部の助言会社と業務委託契約や秘密保持に関する契約を締結する際は、再委託および情報処理システムの利用に関する条項を明確に規定すべきです。\n\n具体的には、助言会社が業務遂行にあたり生成AIを利用する場合は、事前に書面による承諾を得ることを義務づけます。\n\n承諾を与える際の基準としては、学習への再利用が遮断された法人向け環境であること、データの暗号化とアクセス制限が施されていること、および助言会社自身がそのAI事業者と適切な秘密保持契約を締結していることを条件とします。\n\nまた、万が一AIの利用に起因して情報漏洩が発生した場合は、助言会社が一切の責任を負う旨の損害賠償条項を明記しておくことが実務上の防衛策となります。\n\nあわせて読みたい\n\n「知財DDで5億円減額」の残酷な現実。M&A・IPO直前にエンジニアの“コピペ”が露呈する瞬間と、法務が仕掛ける現場監査術\n\nAI導入を社内に定着させるには？管理部門が押さえたい推進体制とルール整備のポイント\n\n過剰な誓約書が招くリスクと競業避止および秘密保持の実務設計\n\n情報システム部門と進める履歴管理と破棄実務\n\n情報漏洩の疑義に備える閲覧や指示履歴の要件\n\nM&Aの交渉過程や取引完了後に、万が一対象企業の機密情報が外部へ流出した疑いが生じた場合、自社が適切な管理を行っていたことを客観的な記録によって証明する必要があります。\n\n法務・人事などの関連部門は情報システム部門と連携し、AIツールの利用履歴に関する記録要件を事前に定義しておくべきです。\n\n記録すべき主な項目は、利用者の識別情報、利用日時、入力された指示文および添付ファイルの名称、そしてアクセス元の端末情報です。これらの操作履歴は、改ざんが不可能な形式で一定期間保全される必要があります。\n\nまた、前述のインサイダー取引規制との兼ね合いから、これらの履歴データは日常業務でシステム管理者が自由に閲覧するのではなく、情報漏洩の疑義や監査の必要性が生じた場合に限り、法務責任者と情報システム責任者の双方の承認を得て開示・調査できる運用体制を構築します。\n\nこのような厳格な監査証跡の仕組みを整えることで、現場に対する心理的な抑止力として機能するとともに、有事の際の迅速な原因究明が可能になります。\n\n交渉破談や取引完了後のデータ消去証明の手続き\n\nM&Aの交渉が途中で破談となった場合や、無事に取引が完了した後は、売り手との秘密保持契約に基づき、受領した秘密情報およびその複製物を速やかに返還または破棄する義務が生じます。\n\n資料をAI環境へ投入していた場合、手元のパソコンからファイルを削除するだけでは破棄義務を完了したことにはなりません。\n\nAIシステムのサーバー上や一時保存領域、さらにはチャット履歴のデータベースに残存しているデータを含め、完全に消去する必要があります。\n\n法務部門と情報システム部門は、案件終了時のチェックリストにAI環境内のデータ消去手続きを組み込みます。\n\n具体的には、システム管理画面から該当プロジェクトの作業領域および履歴データを完全に削除したうえで、システム上の削除完了画面の記録を保全します。\n\nまた、AI事業者の仕様上、一定期間のバックアップ領域にデータが残存する場合は、自動消去されるまでの期間と、その間も厳格なアクセス制限が維持される旨の仕様書を事業者から取得し、売り手側へ提出する破棄証明書の根拠資料として保管します。\n\n外部の助言会社に対しても同様に、AI環境内のデータ消去を含めた破棄完了報告書の提出を義務づけることで、取引終了後の残存リスクを確実に遮断できます。\n\nあわせて読みたい\n\n個人情報漏えいの疑いが起きたら？ 法務が押さえたい報告要否と初動対応\n\n『スタートアップM&Aガイダンス』に基づく人事PMI実務とキーマン離職リスクへの対処方法\n\nまとめ\n\nM&AにおけるAI活用は、限られた時間で膨大な資料を精査する強力な武器となる一方、秘密保持契約の違反や個人情報保護法、インサイダー取引規制といった重大な法的リスクを伴います。\n\n法務部門の責任者には、現場の利便性を一律に奪うのではなく、 契約条件や技術的仕様を精査したうえで、安全に利用できる情報の境界線を明確に示す役割 が求められます。\n\nまずは現在社内で利用されているAI環境の契約約款と、システム管理者のアクセス権限の仕様を情報システム部門とともに確認することから着手してください。\n\nそのうえで、マスキング処理を前提とした利用基準の策定、外部委託先との契約条項の整備、そして案件終了時の確実なデータ消去手順を運用に組み込むことで、攻めのM&A推進と堅牢な機密管理の両立を実現できます。\n\n法務のノウハウと課題可決のヒントが詰まっている資料を無料プレゼント！\n\n電子署名や契約書作成・レビューなど効率化したい法務担当者がダウンロードした資料をまとめました。\n\n全て無料でダウンロードできるおすすめの資料を使って生産性を上げませんか？\n\n運営会社\n\nプライバシーポリシー\n\nCookie等ポリシー\n\nサイトポリシー\n\nご利用規約\n\n免責事項\n\nサイトマップ -->\n\n「個人情報の保護に関する法律」に基づく公表事項\n\nカスタマーハラスメントに対する行動指針\n\n採用活動におけるハラスメントに対する行動指針\n\n株式会社MS-Japan Copyright © Matching Service Japan Co., Ltd. All Rights Reserved.\n\n株式会社MS-Japan Copyright © Matching Service Japan Co., Ltd. All Rights Reserved.",
+          "contentAuthor": "",
+          "sourceUrl": "",
+          "sourceAuthor": "",
+          "sourceAccess": "unknown",
+          "relevant": true,
+          "relevanceReason": "文章围绕M&A中利用生成式AI的合法标准与机密管理，具体涉及保密协议、个人信息保护法、内幕交易规制及合同条款设计，属于AI法律合规实务分析，对法律专业读者有实质参考价值。",
+          "isAggregatedSource": false
+        },
+        {
           "category": "product",
           "categoryReason": "文章主旨是介绍一个开放数据目录与MCP服务器的产品化发布，包括数据集内容、技术接口、部署方式和许可条款，属于法律AI工具与数据产品。",
           "discovery": {
@@ -6298,7 +6499,7 @@
         {
           "date": "2026-12-15",
           "titleEn": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
-          "titleZh": "BaLeQA：孟加拉语法律问答基准测试",
+          "titleZh": "BaLeQA：孟加拉语法律问答基准",
           "url": "https://arxiv.org/abs/2612.25477v1",
           "authors": [
             "Shuchismita Anwar",
@@ -6306,8 +6507,22 @@
             "Mousumi Akter"
           ],
           "abstractEn": "Large language models (LLMs) have demonstrated promising capabilities in legal knowledge and reasoning, yet their performance remains underexplored in low-resource languages and jurisdiction-specific legal systems like Bangla. To address this gap, we introduce BaLeQA (Bangla Legal Question Answering), the first large-scale, human-verified benchmark specifically designed to evaluate LLMs on Bangladeshi law. BaLeQA comprises 3,717 multiple-choice questions (MCQs) and 342 open-ended questions collected from Bangladesh Bar Council and Bangladesh Judicial Service examination materials, with lawyer-authored reference answers for the written questions. Beyond providing a benchmark for Bangla legal question answering, BaLeQA introduces a comprehensive evaluation setup that examines both answer selection and open-ended legal reasoning. For MCQs, we assess option dependence, positional sensitivity and prompt effects through controlled perturbations. For open-ended questions, we introduce a human-in-the-loop evaluation framework that assesses model responses using a lawyer-validated rubric. This distinguishes BaLeQA from benchmarks that assess only closed-form legal knowledge or rely on automated evaluation alone. Experiments across diverse model families show that GPT-6-Luna and Gemini-3.1-Flash-Lite achieve the strongest overall performance, while Bangla-legal-specialized models consistently underperform stronger general-purpose systems.",
-          "abstractZh": "大型语言模型（LLMs）在法律知识和推理方面已展现出令人期待的能力，然而在孟加拉语等低资源语言和特定司法管辖区的法律体系中，其表现仍未被充分探索。为填补这一空白，我们推出了BaLeQA（孟加拉语法律问答），这是首个专门用于评估LLMs在孟加拉国法律方面表现的大规模、经人工验证的基准测试。BaLeQA包含从孟加拉国律师委员会和孟加拉国司法服务考试材料中收集的3，717道多项选择题（MCQs）和342道开放式问题，其中书面问题附有律师撰写的参考答案。除了提供孟加拉语法律问答的基准测试外，BaLeQA还引入了一个全面的评估设置，同时考察答案选择和开放式法律推理。对于多项选择题，我们通过受控扰动评估选项依赖性、位置敏感性和提示效应。对于开放式问题，我们引入了一个人在环评估框架，使用经律师验证的评分标准来评估模型回答。这使BaLeQA区别于仅评估封闭式法律知识或仅依赖自动评估的基准测试。跨不同模型系列的实验表明，GPT-6-Luna和Gemini-3.1-Flash-Lite取得了最强的整体表现，而专门针对孟加拉语法律的模型始终不如更强大的通用系统。",
+          "abstractZh": "大型语言模型（LLMs）在法律知识和推理方面已展现出令人期待的能力，然而在孟加拉语等低资源语言和特定司法管辖区的法律体系中，其表现仍未被充分探索。为填补这一空白，我们推出了BaLeQA（孟加拉语法律问答），这是首个专门用于评估LLMs在孟加拉国法律方面表现的大规模、经人工验证的基准。BaLeQA包含3,717道多项选择题（MCQs）和342道开放式问题，这些题目收集自孟加拉国律师委员会和孟加拉国司法服务考试的备考材料，其中书面问题附有律师撰写的参考答案。除了为孟加拉语法律问答提供基准之外，BaLeQA还引入了一个全面的评估设置，同时考察答案选择和开放式法律推理。对于多项选择题，我们通过受控扰动来评估选项依赖性、位置敏感性和提示效应。对于开放式问题，我们引入了一个人在环评估框架，使用经律师验证的评分标准来评估模型回答。这使BaLeQA区别于仅评估封闭式法律知识或仅依赖自动评估的基准。跨多种模型家族的实验表明，GPT-6-Luna和Gemini-3.1-Flash-Lite取得了最强的整体表现，而孟加拉语法律专用模型则始终不如更强大的通用系统。",
           "pdfUrl": "https://arxiv.org/pdf/2612.25477v1"
+        },
+        {
+          "date": "2026-12-15",
+          "titleEn": "CLAREX: Collaborative persian Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+          "titleZh": "CLAREX：基于术语扩展和查询重构的协作式波斯语法律智能体检索，依托图式经验记忆",
+          "url": "https://arxiv.org/abs/2612.25402v3",
+          "authors": [
+            "Marzieh Karimi",
+            "Mehran Safayani",
+            "Alireza Basiri"
+          ],
+          "abstractEn": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge. This study proposes Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory (CLAREX), a graph-augmented multi-agent framework for Persian legal article retrieval. CLAREX integrates a Legal Terminology Expansion Agent to align user expressions with legal concepts, a Query Representation and Reformulation Agent to generate diverse representations of legal information needs, a Graph-Based Experiential Memory built from historical legal consultations to capture practical patterns of legal article usage, and a Dual Graph-Based Re-ranking mechanism combining semantic relevance with structural evidence. The framework was evaluated on a Persian legal benchmark containing statutory resources, annotated real-world legal consultations, and legal reasoning tasks. CLAREX consistently outperforms representative semantic, reasoning-based, graph-based, and case-based retrieval approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively. Furthermore, CLAREX improves bar examination accuracy from 33.0% without retrieval and 36.8% with conventional retrieval-augmented generation to 40.0%. These results demonstrate that integrating multi-agent query transformation with graph-based experiential knowledge provides an effective approach for improving legal retrieval and reasoning in low-resource legal domains.",
+          "abstractZh": "法律条文检索仍然具有挑战性，因为用户通常使用非正式且依赖语境的语言来描述法律问题，而法律条文则依赖于正式和抽象的术语。现有的检索方法主要关注文本相似性，难以弥合用户表达、法律条文语言和实践法律知识之间的差距。本研究提出了基于术语扩展和查询重构的协作式法律智能体检索（CLAREX），这是一个用于波斯语法律条文检索的图增强多智能体框架。CLAREX集成了一个法律术语扩展智能体，用于将用户表达与法律概念对齐；一个查询表示与重构智能体，用于生成法律信息需求的多样化表示；一个基于图的经验记忆，由历史法律咨询构建，用于捕捉法律条文使用的实践模式；以及一个基于双图的重排序机制，结合语义相关性与结构证据。该框架在一个包含成文法资源、标注的真实法律咨询和法律推理任务的波斯语法律基准上进行了评估。CLAREX始终优于代表性的语义、基于推理、基于图和基于案例的检索方法，实现了66.6%的Recall@5和48.6%的MAP@5，分别比最强基线提高了12.8和10.0个百分点。此外，CLAREX将律师资格考试准确率从无检索时的33.0%和传统检索增强生成时的36.8%提高到40.0%。这些结果表明，将多智能体查询转换与基于图的经验知识相结合，为在低资源法律领域改进法律检索和推理提供了一种有效方法。",
+          "pdfUrl": "https://arxiv.org/pdf/2612.25402v3"
         },
         {
           "date": "2026-12-15",
@@ -13367,6 +13582,56 @@
         }
       ],
       "policy": [
+        {
+          "category": "policy",
+          "categoryReason": "文章主旨为智能体治理的制度框架与各国监管规则梳理，核心是规则与治理体系，而非产品、评测或行业趋势。",
+          "discovery": {
+            "method": "web-search",
+            "providers": [
+              "anysearch"
+            ],
+            "queries": [
+              "cn-industry-11-open"
+            ],
+            "publicationEvidence": [
+              {
+                "date": "2026-11-23",
+                "text": "2026-11-23 19:07 信通院",
+                "method": "header_date",
+                "source": "anysearch_extract"
+              }
+            ],
+            "sourceCoverage": {
+              "kind": "outside_fixed_sources",
+              "host": "digitalelite.cn"
+            },
+            "editorial": {
+              "status": "accept",
+              "sourceForm": "article",
+              "requiresPrimaryVerification": false,
+              "title": "智能体治理研究报告（2026年）",
+              "reason": "该文是对中国信通院政策与经济研究所与中国政法大学人工智能法研究院2026年9月联合发布的《智能体治理研究报告（2026年）》的实质综述，正文详述了智能体风险图谱、三层治理框架（身份权限与数据、行为审计与动态干预、责任配置与可信互联）、按控制力归责原则、全球治理路径比较（美欧新中）及具体制度建议，属于围绕AI治理的实质法律分析，符合行业观察方向；报告为智库研究而非已生效法规，文中已区分报告性质，无需按强制标准核验。",
+              "kind": "article",
+              "region": "mixed",
+              "theme": "治理研究与观点"
+            }
+          },
+          "date": "2026-11-23",
+          "platform": "www.digitalelite.cn",
+          "titleEn": "智能体治理研究报告（2026年）",
+          "titleZh": "智能体治理研究报告（2026年）",
+          "url": "https://www.digitalelite.cn/h-nd-10227.html",
+          "summaryZh": "中国信息通信研究院政策与经济研究所与中国政法大学人工智能法研究院于2026年9月联合发布《智能体治理研究报告（2026年）》。2026年智能体技术快速走向成熟，人工智能从对话问答转向自主完成实际任务，具备感知、推理规划、调用工具和自主执行能力，带来人机交互方式改变、万智互联网络形态和智能经济模式；同时风险从输出错误文本演变为实际行动失误，可沿网络链条扩散且动态变化，以内容审核、事前审查为主的大模型治理模式难以适配。报告梳理美国、欧盟、新加坡和我国的治理做法：美国通过行政令开展前沿模型审查、依托NIST推进自愿性标准并依靠州立法执法补充规则；欧盟未专门立法，将智能体纳入《人工智能法》风险分级体系；新加坡发布全球首部代理式人工智能治理框架；我国在现有大模型制度上叠加智能体专门规则，出台国家级实施意见和智能体互联国家标准。报告提出基础层、运行层、生态层三层治理框架，并从理念、制度、技术、生态四方面给出建议。",
+          "bodyHtml": "",
+          "bodyText": "智能体治理研究报告（2026年） 2026-11-23 19:07 信通院\n\n二维码\n\n这份报告由中国信息通信研究院政策与经济研究所和中国政法大学人工智能法研究院在 2026 年 9 月联合发布。报告结合 2026 年全球智能体的技术进展、产业应用以及各国治理实践，分析智能体带来的变革和风险，梳理美国、欧盟、新加坡以及我国的治理做法，提出基础层、运行层、生态层三层智能体治理框架，并从理念、制度、技术、生态四个方面给出未来发展建议，可供政府监管、行业企业以及相关研究人员参考。\n\n报告的出台背景是，2026 年智能体技术快速走向成熟，人工智能从只能对话回答问题，转向可以自主完成实际任务。智能体拥有感知、推理规划、调用工具、自主执行的能力，带来人机交互方式改变、万智互联网络形态和智能经济模式。但智能体的自主性、交互性、持续学习能力，也让风险发生变化：风险不再只是输出错误文本，而是会演变为实际行动失误；风险可以沿着网络链条扩散，缺陷也会动态变化。过去针对大模型，以内容审核、事前审查为主的治理模式已经难以适配新情况，全球各个经济体都在探索相关规则，在此背景下，本报告对智能体治理问题开展系统性研究。\n\n报告主体一共五个章节。\n\n第一章介绍智能体时代出现的新形势与新变革。技术上，智能体包含感知、记忆、规划、行动四大模块，依靠 MCP、A2A 协议完成工具调用和智能体之间的协作。它处理简短任务的能力已经很强，但面对周期长、步骤复杂的任务还存在明显短板。按照 Gartner 划分的发展阶段，当前智能体正处于从任务特定代理向协作代理生态系统跨越的阶段。产业方面，各类企业纷纷入局，主要采取垂直整合、外延并购、生态赋能三种布局方式，行业竞争已经从单一产品比拼转向生态竞争。智能体分为本地开源自托管、本地闭源打包分发、云端 SaaS、API/SDK 嵌入四种部署形态，端侧智能体成为各方争夺的重点。在社会范式层面，智能体成为新的交互超级入口，网络从万物互联迈向万智互联，同时推动生产效率提升，催生超级个体，带动传统产业智能化转型。\n\n第二章分析智能体时代人工智能治理面临的新问题，搭建起智能体风险图谱，阐释治理的内在逻辑。智能体风险逐层传导，第一层是原有大模型风险的迁移，幻觉会转化成现实操作失误，数据隐私泄露问题进一步加剧；第二层是自主行为带来的新增风险，包括权限越权、工具组件带来的安全隐患；第三层是多主体交互协作带来的风险，会出现风险级联传导、数据跨域失控、责任难以追溯、身份伪造，甚至多个智能体串通形成虚假共识；第四层风险向外扩散，冲击劳动力市场，带来平台垄断等经济社会问题；最底层的底线风险是人类是否能够持续有效控制智能体，存在人类判断力被弱化、前沿系统失控的隐患。对比传统大模型，智能体治理的重心从内容合规、事前审查，转向行为约束和全周期治理。报告进一步提出治理需要回答三个核心问题：治理的前提是依靠身份和权限确定治理对象；治理的核心是依靠行为审计管控完整行动过程；治理秩序需要依靠交互规则和责任配置搭建产业生态，这也是三层治理框架的逻辑来源。\n\n第三章梳理全球智能体治理的发展动向。各个地区基于自身国情形成不同治理路径。美国重点防范前沿 AI 能力无序扩散，一方面通过行政令开展前沿模型审查，另一方面依托 NIST 推进自愿性标准建设，同时依靠州立法和执法行动补充责任与透明度相关规则。欧盟以保护公民基本权利为出发点，没有专门为智能体立新法，把智能体纳入《人工智能法》的风险分级体系，借助数据保护机构的指南细化行为要求，同时利用竞争法规约束大型平台的接入与优待行为。新加坡目标是打造全球可信 AI 枢纽，发布全球首部代理式人工智能治理框架，配套安全指引和 AI 验证工具，依靠轻监管、重工具的模式，同时开展区域治理外交输出自身治理理念。我国立足 “人工智能 +” 行动的产业应用需求，采取在现有大模型制度基础上叠加智能体专门规则的治理模式，出台国家级实施意见，发布智能体互联国家标准，金融、医疗等领域也出台团体标准，坚持边发展边规范。\n\n第四章是报告的核心，构建智能体三层治理框架。\n\n基础层作为数据与身份底座，解决智能体是谁、可以做什么的问题，分为身份管理、权限管理、数据管理。身份管理将每一个实际运行的智能体作为标识单元，建立包含开发者、能力、安全等级的数字身份档案，完成登记、校验、动态撤销全流程闭环，国内已经开展智能体身份码试点。权限管理遵循最小权限原则，落实动态授权、权限隔离、权限及时撤销，对于转账、删除数据等高风险操作执行二次授权，防范越权行为。数据管理意识到风险载体已经从静态数据库变成动态记忆与行动链条，数据采集坚持最小必要，存储做到分域保管、按时清理，数据流转过程分级管控，实现全链路可追溯。\n\n运行层聚焦执行和动态控制，解决智能体做了什么、如何实现审计追溯的问题，涵盖审查评估、透明披露、动态监测和干预处置。审查评估的对象不再只是模型本身，而是模型、工具链、记忆、规划共同组成的完整系统，评估方式从静态的基准测试，转向沙箱内动态行为评估，同时也要面对测试基准饱和、模型主动欺骗、多智能体评估手段不足的现实难题，报告也区分官方预置、社区贡献、第三方商店三类技能的不同风险。透明披露分为三层：身份透明，让用户明确知晓自己正在和人工智能交互；能力透明，向用户披露权限、工具调用情况和潜在风险；过程透明，让运行状态可感知，决策链路可以追溯。动态监测与干预要求实现真正的 “人在回环”，对全链路异常行为开展监测，留存完整审计日志，设置熔断、一键关停等分级处置手段，守住人类最终控制权。\n\n生态层关注生态和价值协同，解决智能体如何交互、出现问题谁来承担责任的问题，包含责任配置、可信互联、竞争有序。责任配置按照 “看控制力而非看代码” 的原则分配责任，谁对系统拥有实际控制，谁就要承担对应责任，结合侵权追责、专项保险、补偿基金、安全港等多种方式搭建风险兜底体系，避免责任悬空或者风险向下转嫁。可信互联需要应对 MCP、A2A 等各类协议碎片化的现状，推动标准兼容收敛，建设智能体注册公共平台，保障通信信道安全。竞争有序分析了大型平台双重授权和智能体用户授权两种现实模式的矛盾，预判当智能体成为流量入口后会出现生态封闭、自我优待等守门人风险，提出依靠互通协议和数字市场监管维护市场公平。\n\n第五章是智能体治理的未来展望，从四个维度提出方向。第一是理念引领，统筹安全和发展，坚持人类主导地位，使用敏捷治理思路跟上技术迭代节奏。第二是完善制度，厘清产权，划分多方权责，细化不同行业场景的规则，筑牢制度基础。第三是强化技术创新，迭代身份权限、安全评测、风险监测干预相关技术，用技术提升治理能力。第四是搭建多元共治的生态，落实各主体责任，维护开放公平的市场，加强国际治理合作，完善公众权益保障机制。\n\n这份报告具备理论和实践双重价值。理论上构建完整的智能体风险图谱和三层治理框架，厘清智能体和传统大模型在风险、评估、治理逻辑上的差异。实践层面总结全球监管经验与产业案例，为政策、标准制定提供支撑，报告提出的身份标识、动态最小权限、审计留痕、按控制力归责等思路，也可以直接用于企业智能体产品的研发和安全部署。同时报告客观分析产业竞争、平台博弈等现实矛盾，提示端侧智能体、多智能体协同、智能体互联等方向的机遇与风险，帮助行业理解智能体时代发展趋势。报告认为，智能体治理不能简单照搬传统人工智能监管模式，需要适配技术快速变化的特点，实现安全保障和产业高质量发展之间的平衡。（文：安模智；数字菁英网；部分内容由AI生成）\n\n附件下载(1)：\n\n智能体治理研究报告（2026年）.pdf\n\n信通院\n\n报告‧智能体 报告‧人工智能安全 报告‧智能体安全\n\n上一篇 《网络安全技术 人工智能应用安全 广播电视》国家标准化指导性技术文件征求意见\n\n下一篇 筑牢数据要素责任底座，激活公共数据价值 ——《江苏省公共数据资源开发利用责任制规定（试行）》深度解读\n\n数字菁英网版权及免责声明:\n\n1、凡本网注明“来源：数字菁英网、数模智、安模智、模智盾”及标有原创的所有作品，版权均属于数字菁英（数字菁英网）。未经允许禁止转载、摘编及镜像，违者必究。对于经过授权可以转载我方内容的单位，也必须保持转载文章、图像、音视频的完整性，并完整标注作者信息和本站来源。\n\n2、凡本网注明“来源：XXX（非 数字菁英网、 数字菁英网、数模智、安模智、模智盾 ）”的作品，均转载自其它媒体，转载目的在于传递更多信息，并不代表本网赞同其观点和对其真实性负责。\n\n3、如因作品内容、版权和其它问题需要同本网（serv@digitalelite.cn）联系的，请在相关作品刊发之日起30日内进行。\n\n数字菁英网\n\n关于我们 数字课程\n\n我要投搞 政企服务\n\n合作伙伴 专家 智库\n\n版权声明 活动论坛\n\n联系我们 数据文献\n\n联系我们\n\n内容投稿：serv@digitalelite.cn\n\n业务合作：hezuo@digitalelite.cn\n\n反馈投诉：feedback@digitalelite.cn\n\n加入我们：zhaopin@digitalelite.cn\n\n电 话：010-58441538\n\n数字理政站群\n\n北京数字理政规划设计研究院有限公司（北京数字理政科技发展中心）\n\nCopyright ©2021-2026 数字菁英网 版权所有 邮箱：serv@digitalelite.cn 法律顾问：北京北石律师事务所\n\n京ICP备2026090484号-1\n\n--- 同一来源的另一正文版本 ---\n\n[申领个人证书](https://digitalelite.cn/h-col-316.html)\n\n[专家智库](https://digitalelite.cn/h-col-350.html)\n\n[资料文献库](https://digitalelite.cn/h-col-321.html)\n\n[关于数字菁英网](https://digitalelite.cn/h-col-319.html)\n\n[考试练习系统](https://home.kyexam.com/login/u/4mzm8mARL0v)\n\n[![logo](https://13115299.s21i.faiusr.com/4/1/ABUIABAEGAAgmcLj2AYozf-gqQEwtQo4ugI.png.webp)](https://digitalelite.cn/index.jsp)\n\n- [首页](https://digitalelite.cn/)\n- [数模智](https://digitalelite.cn/h-col-104.html)\n- [安模智](https://digitalelite.cn/h-col-397.html)\n- [研究报告](https://digitalelite.cn/h-col-398.html)\n- [会议活动](https://digitalelite.cn/h-col-329.html)\n- [培训服务](https://digitalelite.cn/h-col-316.html)\n  \n  - [查询证书](https://digitalelite.cn/h-col-347.html)\n- [政企服务](https://digitalelite.cn/h-col-317.html)\n\n# 智能体治理研究报告（2026年）\n\n2026-11-23 19:07 信通院\n\n![](https://digitalelite.cn/qrCode.jsp?cmd=responsiveDetailQR&id=10227&lcid=2052&t=1)\n\n二维码\n\n这份报告由中国信息通信研究院政策与经济研究所和中国政法大学人工智能法研究院在 2026 年 9 月联合发布。报告结合 2026 年全球智能体的技术进展、产业应用以及各国治理实践，分析智能体带来的变革和风险，梳理美国、欧盟、新加坡以及我国的治理做法，提出基础层、运行层、生态层三层智能体治理框架，并从理念、制度、技术、生态四个方面给出未来发展建议，可供政府监管、行业企业以及相关研究人员参考。\n\n报告的出台背景是，2026 年智能体技术快速走向成熟，人工智能从只能对话回答问题，转向可以自主完成实际任务。智能体拥有感知、推理规划、调用工具、自主执行的能力，带来人机交互方式改变、万智互联网络形态和智能经济模式。但智能体的自主性、交互性、持续学习能力，也让风险发生变化：风险不再只是输出错误文本，而是会演变为实际行动失误；风险可以沿着网络链条扩散，缺陷也会动态变化。过去针对大模型，以内容审核、事前审查为主的治理模式已经难以适配新情况，全球各个经济体都在探索相关规则，在此背景下，本报告对智能体治理问题开展系统性研究。\n\n报告主体一共五个章节。\n\n第一章介绍智能体时代出现的新形势与新变革。技术上，智能体包含感知、记忆、规划、行动四大模块，依靠 MCP、A2A 协议完成工具调用和智能体之间的协作。它处理简短任务的能力已经很强，但面对周期长、步骤复杂的任务还存在明显短板。按照 Gartner 划分的发展阶段，当前智能体正处于从任务特定代理向协作代理生态系统跨越的阶段。产业方面，各类企业纷纷入局，主要采取垂直整合、外延并购、生态赋能三种布局方式，行业竞争已经从单一产品比拼转向生态竞争。智能体分为本地开源自托管、本地闭源打包分发、云端 SaaS、API/SDK 嵌入四种部署形态，端侧智能体成为各方争夺的重点。在社会范式层面，智能体成为新的交互超级入口，网络从万物互联迈向万智互联，同时推动生产效率提升，催生超级个体，带动传统产业智能化转型。\n\n第二章分析智能体时代人工智能治理面临的新问题，搭建起智能体风险图谱，阐释治理的内在逻辑。智能体风险逐层传导，第一层是原有大模型风险的迁移，幻觉会转化成现实操作失误，数据隐私泄露问题进一步加剧；第二层是自主行为带来的新增风险，包括权限越权、工具组件带来的安全隐患；第三层是多主体交互协作带来的风险，会出现风险级联传导、数据跨域失控、责任难以追溯、身份伪造，甚至多个智能体串通形成虚假共识；第四层风险向外扩散，冲击劳动力市场，带来平台垄断等经济社会问题；最底层的底线风险是人类是否能够持续有效控制智能体，存在人类判断力被弱化、前沿系统失控的隐患。对比传统大模型，智能体治理的重心从内容合规、事前审查，转向行为约束和全周期治理。报告进一步提出治理需要回答三个核心问题：治理的前提是依靠身份和权限确定治理对象；治理的核心是依靠行为审计管控完整行动过程；治理秩序需要依靠交互规则和责任配置搭建产业生态，这也是三层治理框架的逻辑来源。\n\n第三章梳理全球智能体治理的发展动向。各个地区基于自身国情形成不同治理路径。美国重点防范前沿 AI 能力无序扩散，一方面通过行政令开展前沿模型审查，另一方面依托 NIST 推进自愿性标准建设，同时依靠州立法和执法行动补充责任与透明度相关规则。欧盟以保护公民基本权利为出发点，没有专门为智能体立新法，把智能体纳入《人工智能法》的风险分级体系，借助数据保护机构的指南细化行为要求，同时利用竞争法规约束大型平台的接入与优待行为。新加坡目标是打造全球可信 AI 枢纽，发布全球首部代理式人工智能治理框架，配套安全指引和 AI 验证工具，依靠轻监管、重工具的模式，同时开展区域治理外交输出自身治理理念。我国立足 “人工智能 +” 行动的产业应用需求，采取在现有大模型制度基础上叠加智能体专门规则的治理模式，出台国家级实施意见，发布智能体互联国家标准，金融、医疗等领域也出台团体标准，坚持边发展边规范。\n\n第四章是报告的核心，构建智能体三层治理框架。\n\n基础层作为数据与身份底座，解决智能体是谁、可以做什么的问题，分为身份管理、权限管理、数据管理。身份管理将每一个实际运行的智能体作为标识单元，建立包含开发者、能力、安全等级的数字身份档案，完成登记、校验、动态撤销全流程闭环，国内已经开展智能体身份码试点。权限管理遵循最小权限原则，落实动态授权、权限隔离、权限及时撤销，对于转账、删除数据等高风险操作执行二次授权，防范越权行为。数据管理意识到风险载体已经从静态数据库变成动态记忆与行动链条，数据采集坚持最小必要，存储做到分域保管、按时清理，数据流转过程分级管控，实现全链路可追溯。\n\n运行层聚焦执行和动态控制，解决智能体做了什么、如何实现审计追溯的问题，涵盖审查评估、透明披露、动态监测和干预处置。审查评估的对象不再只是模型本身，而是模型、工具链、记忆、规划共同组成的完整系统，评估方式从静态的基准测试，转向沙箱内动态行为评估，同时也要面对测试基准饱和、模型主动欺骗、多智能体评估手段不足的现实难题，报告也区分官方预置、社区贡献、第三方商店三类技能的不同风险。透明披露分为三层：身份透明，让用户明确知晓自己正在和人工智能交互；能力透明，向用户披露权限、工具调用情况和潜在风险；过程透明，让运行状态可感知，决策链路可以追溯。动态监测与干预要求实现真正的 “人在回环”，对全链路异常行为开展监测，留存完整审计日志，设置熔断、一键关停等分级处置手段，守住人类最终控制权。\n\n生态层关注生态和价值协同，解决智能体如何交互、出现问题谁来承担责任的问题，包含责任配置、可信互联、竞争有序。责任配置按照 “看控制力而非看代码” 的原则分配责任，谁对系统拥有实际控制，谁就要承担对应责任，结合侵权追责、专项保险、补偿基金、安全港等多种方式搭建风险兜底体系，避免责任悬空或者风险向下转嫁。可信互联需要应对 MCP、A2A 等各类协议碎片化的现状，推动标准兼容收敛，建设智能体注册公共平台，保障通信信道安全。竞争有序分析了大型平台双重授权和智能体用户授权两种现实模式的矛盾，预判当智能体成为流量入口后会出现生态封闭、自我优待等守门人风险，提出依靠互通协议和数字市场监管维护市场公平。\n\n第五章是智能体治理的未来展望，从四个维度提出方向。第一是理念引领，统筹安全和发展，坚持人类主导地位，使用敏捷治理思路跟上技术迭代节奏。第二是完善制度，厘清产权，划分多方权责，细化不同行业场景的规则，筑牢制度基础。第三是强化技术创新，迭代身份权限、安全评测、风险监测干预相关技术，用技术提升治理能力。第四是搭建多元共治的生态，落实各主体责任，维护开放公平的市场，加强国际治理合作，完善公众权益保障机制。\n\n这份报告具备理论和实践双重价值。理论上构建完整的智能体风险图谱和三层治理框架，厘清智能体和传统大模型在风险、评估、治理逻辑上的差异。实践层面总结全球监管经验与产业案例，为政策、标准制定提供支撑，报告提出的身份标识、动态最小权限、审计留痕、按控制力归责等思路，也可以直接用于企业智能体产品的研发和安全部署。同时报告客观分析产业竞争、平台博弈等现实矛盾，提示端侧智能体、多智能体协同、智能体互联等方向的机遇与风险，帮助行业理解智能体时代发展趋势。报告认为，智能体治理不能简单照搬传统人工智能监管模式，需要适配技术快速变化的特点，实现安全保障和产业高质量发展之间的平衡。（文：安模智；数字菁英网；部分内容由AI生成）\n\n附件下载(1)：\n\n- [智能体治理研究报告（2026年）.pdf](https://download.s21i.faiusr.com/13115299/0/1/ABUIABA9GAAgkr2Q2AYozPmOjAY.pdf?f=%E6%99%BA%E8%83%BD%E4%BD%93%E6%B2%BB%E7%90%86%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A%EF%BC%882026%E5%B9%B4%EF%BC%89.pdf&v=1795432082 \"智能体治理研究报告（2026年）.pdf\")[](https://13115299.s21i.faiusr.com/61/1/ABUIABA9GAAgkr2Q2AYozPmOjAY.pdf \"file.name\")\n\n信通院\n\n[报告‧智能体](https://digitalelite.cn/h-nr.html?g=468)[报告‧人工智能安全](https://digitalelite.cn/h-nr.html?g=469)[报告‧智能体安全](https://digitalelite.cn/h-nr.html?g=470)\n\n上一篇 [《网络安全技术 人工智能应用安全 广播电视》国家标准化指导性技术文件征求意见](https://digitalelite.cn/h-nd-10228.html)\n\n下一篇 [筑牢数据要素责任底座，激活公共数据价值 ——《江苏省公共数据资源开发利用责任制规定（试行）》深度解读](https://digitalelite.cn/h-nd-10226.html)\n\n- ![2026年度人工智能治理调查.png](https://13115299.s21i.faiusr.com/4/1/ABUIABAEGAAg36f01wYogJ2FmAQwgA84uAg.png.webp)\n\n数字菁英网版权及免责声明:\n\n![](https://0.ss.508sys.com/image/rimage/module/richdefault.jpg)\n\n1、凡本网注明“来源：数字菁英网、数模智、安模智、模智盾”及标有原创的所有作品，版权均属于数字菁英（数字菁英网）。未经允许禁止转载、摘编及镜像，违者必究。对于经过授权可以转载我方内容的单位，也必须保持转载文章、图像、音视频的完整性，并完整标注作者信息和本站来源。\n\n2、凡本网注明“来源：XXX（非数字菁英网、数字菁英网、数模智、安模智、模智盾）”的作品，均转载自其它媒体，转载目的在于传递更多信息，并不代表本网赞同其观点和对其真实性负责。\n\n3、如因作品内容、版权和其它问题需要同本网（serv@digitalelite.cn）联系的，请在相关作品刊发之日起30日内进行。\n\n[![](https://13115299.s21i.faiusr.com/4/1/ABUIABAEGAAgxPaT2QYotsvXiwUwtQo4ugI.png.webp)](https://digitalelite.cn/)\n\n数字菁英网\n\n[关于我们](https://digitalelite.cn/h-col-319.html) [数字课程](https://digitalelite.cn/h-col-316.html)\n\n[我要投搞](https://digitalelite.cn/h-col-102.html) [政企服务](https://digitalelite.cn/h-col-317.html)\n\n[合作伙伴](https://digitalelite.cn/h-col-319.html) 专家[智库](https://digitalelite.cn/h-col-314.html)\n\n[版权声明](https://digitalelite.cn/h-col-320.html) [活动论坛](https://digitalelite.cn/h-col-329.html)\n\n[联系我们](https://digitalelite.cn/h-col-102.html) [数据文献](https://digitalelite.cn/h-col-321.html)\n\n联系我们\n\n内容投稿：serv@digitalelite.cn 业务合作：hezuo@digitalelite.cn 反馈投诉：feedback@digitalelite.cn 加入我们：zhaopin@digitalelite.cn 电 话：010-58441538\n\n数字理政站群\n\n[北京数字理政规划设计研究院有限公司（北京数字理政科技发展中心）](https://www.dtgov.cn/)\n\nCopyright ©2021-2026 数字菁英网 版权所有 邮箱：serv@digitalelite.cn 法律顾问：北京北石律师事务所\n\n[京ICP备2026090484号-1](https://beian.miit.gov.cn/)",
+          "contentAuthor": "",
+          "sourceUrl": "",
+          "sourceAuthor": "",
+          "sourceAccess": "unknown",
+          "relevant": true,
+          "relevanceReason": "该报告系统研究智能体治理规则，梳理美欧新中等经济体监管路径并提出三层治理框架，涉及AI立法、标准与责任配置，属于法律AI读者关注的监管制度进展。",
+          "isAggregatedSource": false
+        },
         {
           "category": "policy",
           "categoryReason": "文章主旨为科罗拉多州AI决策与聊天机器人法律的实施细则、生效安排及诉讼执行争议，核心是监管规则而非产品、评测或行业趋势。",
